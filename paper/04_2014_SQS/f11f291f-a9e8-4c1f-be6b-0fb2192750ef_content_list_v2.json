@@ -1,0 +1,3100 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Special quasirandom structure in heterovalent ionic systems"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                210,
+                61,
+                792,
+                82
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Atsuto Seko<sup>1,</sup> <sup>2,</sup> <sup>∗</sup> and Isao Tanaka<sup>1,</sup> <sup>2,</sup> <sup>3</sup>"
+                    }
+                ]
+            },
+            "bbox": [
+                354,
+                94,
+                648,
+                109
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "<sup>1</sup>Department of Materials Science and Engineering, Kyoto University, Kyoto 606-8501, Japan <sup>2</sup>Center for Elements Strategy Initiative for Structure Materials (ESISM), Kyoto University, Kyoto 606-8501, Japan <sup>3</sup>Nanostructures Research Laboratory, Japan Fine Ceramics Center, Nagoya 456-8587, Japan (Dated: June 24, 2021)"
+                    }
+                ]
+            },
+            "bbox": [
+                183,
+                113,
+                823,
+                128
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                112,
+                127,
+                892,
+                143
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                184,
+                140,
+                818,
+                169
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The use of a special quasirandom structure (SQS) is a rational and eficient way to approximate random alloys. A wide variety of physical properties of metallic and semiconductor random alloys have been successfully estimated by a combination of an SQS and density functional theory (DFT) calculation. Here, we investigate the application of an SQS to the ionic multicomponent systems with configurations of heterovalent ions, including point-charge lattices, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and ZnSnP . It is found that the physical properties do not converge with the supercell size of the SQS. This is ascribed to the fact that the correlation functions of long-range clusters larger than the period of the supercell are not optimized in the SQS. However, we demonstrate that the physical properties of the perfectly disordered structure can be estimated by linear extrapolation using the inverse of the supercell size."
+                    }
+                ]
+            },
+            "bbox": [
+                171,
+                175,
+                831,
+                309
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "I. INTRODUCTION"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                197,
+                333,
+                375,
+                347
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "A. Special quasirandom structure (SQS)"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                125,
+                364,
+                447,
+                378
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Density functional theory (DFT) calculation[1, 2] enables us to compute a wide variety of physical properties. However, it is not directly applicable to random alloys since they are expressed only by average occupancies of constituent atoms. The use of a special quasirandom structure (SQS)[3] is one approach to approximating random alloys. In this approach, a periodic ordered structure having a similar atomic configuration to the perfectly disordered structure is used as mentioned below. By replacing the perfectly disordered structure with a periodic ordered structure, physical properties can be easily computed by DFT calculation. Owing to the convenience, a combination of DFT calculation and an SQS has been widely used to estimate the physical properties of random alloys such as the mixing enthalpy[4–16], lattice parameters[4–7], elastic properties[17], magnetic properties[4, 18], paramagnetism[19, 20], lattice vibrational properties[12, 21], electronic structure and related properties such as the band gap[8, 22–35], optical absorption spectrum[22] and piezoelectric properties[36]."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                395,
+                491,
+                686
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The idea of the SQS was derived from the cluster expansion (CE) method[37–39]. Within the formalism of the CE method for binary alloys, a physical property Λ for an alloy configuration is written as"
+                    }
+                ]
+            },
+            "bbox": [
+                83,
+                686,
+                491,
+                744
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\Lambda = \\sum_ {\\alpha} V _ {\\alpha} \\cdot \\varphi_ {\\alpha},\\tag{1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f57dbb4c3335554475798b133b1eca706c561323652f73b8d9b87191697984d1.jpg"
+                }
+            },
+            "bbox": [
+                225,
+                752,
+                344,
+                782
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "where "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "V _ { \\alpha }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\varphi _ { \\alpha }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are called the efective cluster interaction (ECI) and the correlation function of cluster α, which ranges from −1 to +1, respectively. The correlation function is used to find an SQS similar to the perfectly disordered structure. The similarity of two alloy configurations is usually measured by the squared norm of the diference of the correlation functions. The similarity of a candidate structure and the perfectly disordered structure is expressed as"
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                790,
+                491,
+                864
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                511,
+                332,
+                919,
+                392
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum_ {\\alpha} \\left| \\varphi_ {\\alpha} - \\varphi_ {\\alpha} ^ {(\\mathrm{disorder})} \\right| ^ {2},\\tag{2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/22458fd295032a4e3b6782755fc8e6c34622516b5adb99b59919f40009586b63.jpg"
+                }
+            },
+            "bbox": [
+                633,
+                402,
+                797,
+                440
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "where "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\varphi _ { \\alpha } ^ { ( \\mathrm { d i s o r d e r } ) }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "denotes the correlation function of cluster α for the perfectly disordered structure that is analytically given according to its composition."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                454,
+                919,
+                503
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "B. Cluster truncation for SQS"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                593,
+                534,
+                839,
+                547
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The definition of similarity given by Eq. (2) can be composed of an infinite number of clusters. However, a small number of truncated pairs has been practically adopted to find the SQS. For instance, in the original paper by Zunger et al.[3], SQSs were obtained by minimizing a similarity defined by pairs up to the fourth nearest neighbor (NN) with a constraint that the correlation function of the first NN pair is exactly the same as that of the perfectly disordered structure. Generally, the similarity must be defined without any a priori knowledge of ECIs. Therefore, the cluster truncation has been determined from an empirical consideration or occasionally from a convergence test of the physical properties with increasing number of pairs."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                566,
+                921,
+                770
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In the general case of optimizing the correlation functions of only a small number of pairs, an SQS with a small number of atoms can be adopted. Such an SQS can be explored exhaustively by calculating the correlation functions of all candidate alloy configurations expressed by a small number of atoms, which are obtained by a search for derivative structures[40, 41]. Among the candidates, the alloy configuration with the closest correlation functions to those of the perfectly disordered structure is regarded as the best SQS."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                770,
+                921,
+                917
+            ]
+        },
+        {
+            "type": "page_aside_text",
+            "content": {
+                "page_aside_text_content": [
+                    {
+                        "type": "text",
+                        "content": "arXiv:1408.6875v1 [cond-mat.mtrl-sci] 28 Aug 2014"
+                    }
+                ]
+            },
+            "bbox": [
+                22,
+                189,
+                58,
+                743
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "∗ seko@cms.mtl.kyoto-u.ac.jp"
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                898,
+                269,
+                912
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/e7ddfd1459f864bd3f34b959866821c5aa925e0478b19b65bb8aa3afbc0a0bb3.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 1. Correlation functions of SQS with the composition of 0.5 in binary systems with the simple cubic lattice. The analytical correlation functions of the perfectly disordered structure are exactly zero. The SQS is constructed by optimizing the correlation functions of pairs up to the fifth NN within "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "4 \\times 4 \\times 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell. The correlation functions of the 15th and 34th NN pairs are exactly one because the 15th and 34th NN pairs are always composed of the same types of atoms owing to the periodicity of the supercell."
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                84,
+                61,
+                486,
+                279
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "To guarantee the accuracy of the SQS, however, the numbers of atoms and clusters used for the SQS should be determined very carefully. Let us consider an SQS with a composition of 0.5 in a binary system with the simple cubic lattice. This SQS is constructed by optimizing the correlation functions of pairs up to the fifth NN by simulated annealing[42, 43] within the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "4 \\times 4 \\times 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell of the simple cubic lattice. The correlation functions of pairs up to 40th NN of the SQS are shown in Fig. 1. As can be seen in Fig. 1, the correlation functions of several pairs deviate from those of the perfectly disordered structure. In particular, the correlation functions of the 15th NN and 34th NN pairs are exactly unity owing to the periodicity of the supercell. When the ECIs of these pairs are not negligible, the deviation of the correlation functions generates systematic errors. To improve the accuracy of the SQS, it is necessary to increase the number of atoms of the SQS and/or the number of pair clusters used for the optimization."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                460,
+                491,
+                738
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "With the exception of multicomponent metallic or isovalent ionic systems, the contributions of long-range ECIs to configurational energetics are not negligible in heterovalent ionic systems, which is ascribed to long-range electrostatic interactions[44]. Therefore, careful validation of the convergence of long-range interactions is necessary to find an SQS in such systems. In this study, we examine the error resulting from the use of an SQS for the calculation of physical properties in heterovalent ionic systems. The dependence of the SQS energy on the numbers of atoms and pairs used to optimize the SQS will be demonstrated. As heterovalent ionic systems, model systems described only with point charges on the spinel and zincblende lattices are first examined, hereafter called the “point-charge spinel lattice” and “pointcharge zincblende lattice”, respectively. The use of such model systems makes it easier to discuss the error of the SQS energy because the exact energy of the perfectly disordered structure can be easily computed. Then, the SQS is applied to the DFT calculation of the energy, volume and band gap in actual "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "systems."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                739,
+                491,
+                915
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                511,
+                65,
+                921,
+                199
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "II. ENERGY OF DISORDERED STRUCTURE IN POINT-CHARGE LATTICE SYSTEMS"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                522,
+                224,
+                911,
+                253
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "A. Point-charge spinel and zincblende lattices"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                532,
+                270,
+                900,
+                285
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "To begin with, we consider cation disordering on a point-charge spinel lattice with the formula "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { { A B _ { 2 } C _ { 4 } } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and a point-charge zincblende lattice with the formula "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { A B C _ { 2 } } ."
+                    },
+                    {
+                        "type": "text",
+                        "content": "where A and B are cations and C is an anion. The spinel structure has two types of cation site, namely tetrahedral fourfold-coordinated and octahedral sixfold-coordinated sites. The number of octahedral sites is double the number of tetrahedral sites. When all the tetrahedral sites are occupied by cation A, the spinel is called “normal”. When all the tetrahedral sites are occupied by cation B, the spinel is called “inverse”. In the zincblende lattice, cations occupy half of the fourfold-coordinated tetrahedral sites and form the face-centered cubic (fcc) lattice. When cations A and B have the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { D 0 _ { 2 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "configuration, the configuration is called the chalcopyrite structure."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                301,
+                921,
+                520
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In point-charge lattices, interatomic interactions are described only by the electrostatic interactions between point charges. The electrostatic energy "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E _ { \\mathrm { e s } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "for a pointcharge configuration is expressed by"
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                520,
+                921,
+                580
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E _ {\\mathrm{es}} = \\frac {1}{2} \\sum_ {i, j} \\frac {q _ {i} q _ {j}}{r _ {i j}},\\tag{3}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7ef3ed86aaf48fe35fbbecefc7b3ac5a8c5231d884b6bb6eb61934c93ce183b7.jpg"
+                }
+            },
+            "bbox": [
+                651,
+                589,
+                777,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "where "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "r _ { i j }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "denote the charge of lattice site i and the distance between lattice sites i and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "j ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "respectively. We adopt a point-charge spinel lattice with "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { A } } = + 2 ,"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { B } } = + 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { C } } = - 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", where only the cation disordering is considered. The unit-cell shape is kept cubic. The lattice constant and internal parameter are fixed to 8 <sup>˚</sup>A and 0.3855, respectively. For the point-charge zincblende lattice, charges of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { A } } = + 2 , q _ { \\mathrm { B } } = + 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { C } } = - 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are used. The lattice constant of the point-charge zincblende lattice is set to 5.5 <sup>˚</sup>A. The electrostatic energy is evaluated by the Ewald method[45–47] using the clupan code[48– 50]."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                637,
+                921,
+                811
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The electrostatic energy of the perfectly disordered structure can be exactly evaluated using the average point charges of cation and anion sites, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { c a t i o n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and q<sub>anion</sub>. In the perfectly disordered structure of the point-charge spinel lattice, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { c a t i o n } } ~ = ~ + 8 / 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { a n i o n } } = - 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". Similarly, for the point-charge zincblende lattice, the average point charges are "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { c a t i o n } } = + 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { a n i o n } } = - 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". The exact electrostatic energies of the perfectly disordered structure for the point-charge spinel and zincblende lattices are −78.206 and −89.139 eV/cation, respectively, as listed in Table I."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                811,
+                921,
+                915
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "2"
+                    }
+                ]
+            },
+            "bbox": [
+                906,
+                34,
+                919,
+                46
+            ]
+        }
+    ],
+    [
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/652b3d649b612bbab8f4719d665772326eb0a1797832534d3aa8b1ddf995cb8e.jpg"
+                },
+                "table_caption": [
+                    {
+                        "type": "text",
+                        "content": "TABLE I. Exact electrostatic energy of the perfectly disordered structure for the point-charge spinel and zincblende lattices (Unit: eV/cation). Energies extrapolated from average Monte Carlo (MC) energies and SQS energies are also shown."
+                    }
+                ],
+                "table_footnote": [],
+                "html": "<table><tr><td></td><td>Exact</td><td>MC</td><td colspan=\"2\">SQS</td></tr><tr><td>Spinel</td><td>-78.206</td><td>-78.215</td><td>-78.194 (60th NN)</td><td>-78.249 (300th NN)</td></tr><tr><td>Zincblende</td><td>-89.139</td><td>-89.176</td><td>-89.097 (10th NN)</td><td>-89.118 (50th NN)</td></tr></table>",
+                "table_type": "complex_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                84,
+                141,
+                488,
+                190
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                81,
+                236,
+                490,
+                294
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "B. Supercell approaches"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                187,
+                361,
+                387,
+                375
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "To estimate the energy of the perfectly disordered structure, we adopt two types of supercell approach: Monte Carlo (MC) simulations[51–53] at an extremely high temperature and SQS calculations. In the MC simulations, several types of supercell are constructed by isotropic expansions of the primitive cell up to "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "8 \\times 8 \\times 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "(7162 atoms) and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 2 \\times 1 2 \\times 1 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "(3456 atoms) for the point-charge spinel and zincblende lattices, respectively. The MC simulations are performed at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { 1 \\dot { 5 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "K. Thermodynamic properties are evaluated using canonical MC simulations with the Metropolis algorithm[54]. Thermodynamic averages are calculated for 5000 MC steps per cation after equilibration. Even when considering a large number of MC steps, numerical errors for the thermodynamic average are small. However, the MC simulation is not practically applicable to estimating the energy of the perfectly disordered structure by DFT calculation."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                398,
+                491,
+                647
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "On the other hand, it is practical to use the SQS to estimate the energy of the perfectly disordered structure by DFT calculation. SQSs are explored within a fixed size of supercell using simulated annealing instead of by computing correlation functions for all possible configurations. In this scheme, the accuracy of the SQS is determined by the supercell size L and the number of clusters m used to optimize the SQS. Since a unique solution cannot be obtained by simulated annealing, the simulated annealing is repeated ten times for each L and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "m ."
+                    },
+                    {
+                        "type": "text",
+                        "content": ". SQSs for the spinel and zincblende lattices are searched for using several types of supercell that are up to "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "6 \\times 6 \\times 6"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 2 \\times 1 2 \\times 1 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "expansions of the primitive cells, respectively. Moreover, several pairs up to the 300th and 55th NNs are adopted to optimize the SQS in the point-charge spinel and zincblende lattices, respectively. The MC simulations and SQS explorations are performed using the clupan code."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                652,
+                491,
+                915
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/337ccf26452e92fc8b264fbca32b850972900116cb11aae955bd5c6a4facbe16.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 2. (a)-(c) Diferences in the correlation functions between the perfectly disordered structure and the average MC structure and between the perfectly disordered structure and an SQS with a "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "4 \\times 4 \\times 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell for the spinel lattice. (d)-(f) Diferences in the correlation functions between the perfectly disordered structure and the average MC structure and between the perfectly disordered structure and an SQS with a "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "8 \\times 8 \\times 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell for the zincblende lattice."
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                514,
+                63,
+                919,
+                289
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "C. Correlation functions by supercell approaches"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                522,
+                469,
+                911,
+                484
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Figure 2 shows the diferences between the average correlation functions of pairs obtained from an MC simulation at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { 1 5 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "K and the correlation functions of the perfectly disordered structure for the spinel and zincblende lattices. The diferences in the correlation functions between the SQSs with "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "4 \\times 4 \\times 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "8 \\times 8 \\times 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercells and the perfectly disordered structure for the spinel and zincblende lattices, respectively, are also shown. For the spinel lattice, the correlation functions are optimized up to the 15th NN and 120th NN pairs, as respectively shown in Figs. 2 (b) and (c). For the zincblende lattice, the correlation functions are optimized up to the 5th NN and 55th NN pairs, as respectively shown in Fig. 2 (e) and (f). As can be seen in Fig. 2 (a), the diference in the correlation functions between the average MC structure and the perfectly disordered structure is small and hardly any dependence on the number of pairs is observed. On the other hand, the correlation functions of only pairs up to the 15th NN are well optimized in the SQS (15th NN) as shown in Fig. 2 (b). Although they are closer to those of the perfectly disordered structure than those of the average MC structure, the correlation functions of pairs longer than the 15th NN deviate considerably from those of the perfectly disordered structure. The SQS (120th NN) also has a slightly large deviation of the correlation functions as shown in Fig. 2 (c). Upon increasing the supercell size, the deviation is found to be reduced. The same tendency can be seen for the zincblende lattice."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                507,
+                923,
+                915
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3"
+                    }
+                ]
+            },
+            "bbox": [
+                906,
+                34,
+                919,
+                46
+            ]
+        }
+    ],
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/f0364b4af71fd37aab35677fb881a196d1e7265de2efd4e3623fc52cfdb2aa0c.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 3. Average energies obtained from MC simulations at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { 1 5 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "K for (a) the point-charge spinel lattice and (d) the point-charge zincblende lattice, shown by closed circles. The fitted line and the estimated energy of the perfectly disordered structure are shown by the solid line and closed square, respectively. SQS energies for (b)(c) the point-charge spinel lattice and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { ( e ) ( f ) }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "the point-charge zincblende lattice are also shown."
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                84,
+                66,
+                483,
+                489
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "D. Average energy in MC simulation"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                137,
+                660,
+                436,
+                674
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The deviation of the correlation functions from those of the perfectly disordered structure causes the error in the energy estimation of the perfectly disordered structure. Figures 3 (a) and (d) show the dependence of the average MC energy on the inverse of the supercell size "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 / L"
+                    },
+                    {
+                        "type": "text",
+                        "content": "for the point-charge spinel and zincblende lattices, respectively. For the point-charge spinel lattice, even for the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "L = 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell (7162 atoms), the average MC energy does not converge. Similarly, the average MC energy does not converge even for the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "L = 1 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell (3456 atoms) for the point-charge zincblende lattice. To accurately estimate the energy of the perfectly disordered structure, extrapolation of the average MC energy to "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "L \\to \\infty"
+                    },
+                    {
+                        "type": "text",
+                        "content": "is indispensable. Since the average MC energy and the inverse of the supercell size are likely to have a linear relationship, the energy of the perfectly disordered structure can be estimated by extrapolation with linear regression from a set of average MC energies. The linear relationship is expressed as "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E _ { \\mathrm { a v e } } = a L ^ { - 1 } + b"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", where the y-intercept of the fitted line b corresponds to the energy of the disordered structure. The regression coeficients a and b are estimated using the standard leastsquares technique. As listed in Table I, the estimated energy of the disordered structure for the point-charge spinel lattice is −78.215 eV/cation, which is very close to the exact energy of −78.206 eV/cation. In a similar manner, the estimated energy of the perfectly disordered structure for the point-charge zincblende lattice is −89.176 eV/cation, which is also close to the exact energy of −89.139 eV/cation. These results indicate that the energy of the perfectly disordered structure can be accurately estimated from the linear extrapolation of the energies of random configurations with supercells of several sizes."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                696,
+                491,
+                915
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                511,
+                65,
+                921,
+                343
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "E. SQS energy"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                653,
+                415,
+                779,
+                430
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Next, the energy of the perfectly disordered structure is estimated from a set of SQS energies. Figures 3 (b) and (c) show the SQS energies obtained using pairs up to the 60th NN and 300th NN, respectively, for the pointcharge spinel lattice. Figures 3 (e) and (f) show the SQS energies obtained using pairs up to the 10th NN and 50th NN, respectively, for the point-charge zincblende lattice. Similar to the average MC energy, the SQS energy does not converge at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "L = 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "L = 1 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "for the point-charge spinel and zincblende lattices, respectively. In addition, the situation does not change upon increasing the number of pairs used to optimize the SQS, hence the selection of the number of pairs is practically less important than that of the supercell size in this case. In contrast to the average MC energy, the SQS energies are scattered even for a fixed supercell size. These results mean that the supercell used here is too small to find an ordered structure that can be regarded as the perfectly disordered structure. Therefore, linear extrapolation is needed to estimate the energy of the perfectly disordered structure for both the point-charge spinel and zincblende lattices."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                455,
+                921,
+                761
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Linear fittings of the SQS energies are shown in Figs. 3 (b), (c), (e) and (f). The estimated energies of the disordered structure for the point-charge spinel and zincblende lattices are listed in Table I. For both the point-charge spinel and zincblende lattices, the estimated energies are close to the exact energy and slightly dependent on the choice of the number of pairs used to optimize the SQS. To more accurately estimate the energy of the perfectly disordered structure, SQSs with larger supercells are needed."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                768,
+                921,
+                914
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                906,
+                34,
+                919,
+                45
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "III. APPLICATIONS TO REAL SYSTEMS"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                109,
+                66,
+                464,
+                80
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "So far, the energy of the perfectly disordered structure has been estimated for point-charge lattices where the exact energy of the perfectly disordered structure is known. Next, we attempt to estimate the physical properties of the perfectly disordered structure in real systems, where the exact properties are unknown. Here the energy and band gap of the perfectly cation-disordered structure in "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are estimated in analogy with the point-charge lattices."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                99,
+                491,
+                231
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "DFT calculations are performed by the projector augmented-wave (PAW) method[55, 56] within the Perdew-Burke-Ernzerhof(PBE) exchange-correlation functional[57] as implemented in the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { V A S P }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "code[58, 59]. The plane-wave cutof energy is set to 300 eV. The total energies converge to less than "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { - 2 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "meV. The atomic positions and lattice constants are relaxed until the residual forces become less than "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { - 2 } \\mathrm { e V / \\mathring { A } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". DFT calculations are performed for SQSs constructed by simulated annealing using supercells. The similarity of the SQS and the perfectly disordered structure is defined by pairs up to the 120th and 50th NNs for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", respectively. Supercells are constructed by isotropic expansion of the primitive lattices up to "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "6 \\times 6 \\times 6"
+                    },
+                    {
+                        "type": "text",
+                        "content": "in both "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". Similar to the case of point-charge lattices, a unique solution cannot be obtained by simulated annealing, hence simulated annealing is repeated ten times for each supercell size. Only in the case of a "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "6 \\times 6 \\times 6"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "is single simulated annealing performed owing to the high computational cost."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                231,
+                491,
+                521
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Figure 4 shows the excess energies of the SQSs with several types of supercell for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "2 which are measured from those of the normal spinel and chalcopyrite cation configurations, respectively. Similar to the point-charge lattices, the SQS energy does not converge with increasing supercell size. Therefore, linear extrapolation is carried out to estimate the excess energy of the perfectly disordered structure. The estimated excess energies of the perfectly disordered structure for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are 0.15 and 0.21 eV/cation, which are about "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "0 . 0 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and 0.05 eV/cation larger than those of the SQSs with a "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "6 \\times 6 \\times 6"
+                    },
+                    {
+                        "type": "text",
+                        "content": "supercell, respectively. This indicates that the energy of the perfectly disordered structure cannot be accurately estimated from a single SQS by DFT calculation with a practical computational load. In addition to the excess energy, the volumes of the SQSs for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are also shown in Fig. 4. The volume also does not converge with increasing supercell size. By linear extrapolation of the volumes of the SQSs, the volumes of the perfectly disordered structures are estimated to be 21.306 and 47.309 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { \\AA ^ { 3 } } /"
+                    },
+                    {
+                        "type": "text",
+                        "content": "cation for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", respectively."
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                521,
+                491,
+                840
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The band gaps of the SQSs for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are also shown in Fig. 4. In both "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } } ."
+                    },
+                    {
+                        "type": "text",
+                        "content": "the band gap also does not converge with increasing supercell size. By linear extrapolation of the band gaps of the SQSs, the band gap is estimated to disappear in the perfectly disordered structure. In addition to the wellknown underestimation of the band gap by the PBE functional, it should be noted that the band gaps estimated in this way do not necessarily correspond to those observed in experiments. To compare the computed band gap with the optical band gap typically used to measure the gap, one needs to compute the optical absorption spectrum and obtain the gap by fitting to an empirical equation. Also, Scanlon and Walsh estimated the band gap of cation-disordered "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "using a 64-atom SQS[35]. Their band gap of cation-disordered "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "was 0.75 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { e V } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "obtained using the screened hybrid functional developed by Heyd, Scuseria and Ernzerhof (HSE06). On the basis of the results of the present study, the larger band gap in their study can be ascribed not only to the use of the HSE06 functional but also to the use of a 64-atom SQS without considering the efect of the supercell size."
+                    }
+                ]
+            },
+            "bbox": [
+                83,
+                840,
+                491,
+                914
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/68231cf4f139eba161567ff97704a220f96c96f4fb74bfd0d7dbd33618bf8e56.jpg"
+                },
+                "content": "",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 4. Supercell size dependences of the excess energies, volumes and band gaps of the SQSs in "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The SQSs are constructed by optimizing the correlation functions of pairs up to the 50th and 120th NNs for "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", respectively. The energies of the SQSs are measured from those of the normal spinel and chalcopyrite configurations in "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", respectively."
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "bbox": [
+                514,
+                61,
+                916,
+                479
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                511,
+                667,
+                921,
+                915
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5"
+                    }
+                ]
+            },
+            "bbox": [
+                908,
+                34,
+                918,
+                46
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "IV. CONCLUSION"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                202,
+                65,
+                370,
+                80
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In this study, the physical properties of the perfectly disordered structure were estimated from SQS techniques for heterovalent ionic systems such as the point-charge spinel and zincblende lattices, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { M g A l _ { 2 } O _ { 4 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { Z n S n P _ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "Then, their accuracy was discussed. We found that the physical properties of the SQSs show a clear supercell size dependence and do not converge even when using a supercell considerably larger than that generally used for metallic alloys. This originates from the fact that a large number of long-range ECIs should be considered in heterovalent ionic systems. Therefore, to accurately estimate the physical properties of the perfectly disordered structure using the SQS, it is important to examine the"
+                    }
+                ]
+            },
+            "bbox": [
+                81,
+                98,
+                491,
+                287
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[1] P. Hohenberg and W. Kohn, Phys. Rev. 136, B864 (1964)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                339,
+                488,
+                367
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[2] W. Kohn and L. J. Sham, Phys. Rev. 140, A1133 (1965)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                366,
+                486,
+                381
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[3] A. Zunger, S. H. Wei, L. G. Ferreira, and J. E. Bernard, Phys. Rev. Lett. 65, 353 (1990)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                380,
+                488,
+                406
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[4] C. Jiang, C. Wolverton, J. Sofo, L.-Q. Chen, and Z.-K. Liu, Phys. Rev. B 69, 214202 (2004)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                406,
+                488,
+                433
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[5] D. Shin, R. Arr´oyave, Z.-K. Liu, and A. Van de Walle, Phys. Rev. B 74, 024204 (2006)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                433,
+                488,
+                459
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[6] P. Olsson, I. Abrikosov, and J. Wallenius, Phys. Rev. B 73, 104416 (2006)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                459,
+                490,
+                484
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[7] B. Alling, A. V. Ruban, A. Karimi, O. E. Peil, S. I. Simak, L. Hultman, and I. A. Abrikosov, Phys. Rev. B 75, 045123 (2007)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                484,
+                488,
+                525
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[8] S.-H. Wei, L. G. Ferreira, J. E. Bernard, and A. Zunger, Phys. Rev. B 42, 9622 (1990)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                525,
+                488,
+                551
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[9] D. Shin, A. van de Walle, Y. Wang, and Z.-K. Liu, Phys. Rev. B 76, 144204 (2007)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                551,
+                488,
+                578
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[10] Y. Zhu, G. Chen, H. Ye, A. Walsh, C. Moon, and S.-H. Wei, Phys. Rev. B 77, 245209 (2008)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                578,
+                488,
+                604
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[11] A. Chroneos, H. Bracht, C. Jiang, B. P. Uberuaga, and R. W. Grimes, Phys. Rev. B 78, 195201 (2008)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                604,
+                488,
+                631
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[12] C. K. Gan, Y. P. Feng, and D. J. Srolovitz, Phys. Rev. B 73, 235214 (2006)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                631,
+                488,
+                657
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[13] C. Jiang, D. J. Sordelet, and B. Gleeson, Phys. Rev. B 72, 184203 (2005)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                657,
+                488,
+                684
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[14] M. Sanati, G. L. Hart, and A. Zunger, Phys. Rev. B 68, 155210 (2003)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                684,
+                488,
+                710
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[15] C. Wolverton and V. Ozoli¸nˇs, Phys. Rev. B 73, 144104 (2006)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                709,
+                488,
+                736
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[16] C. R. Stanek, C. Jiang, B. P. Uberuaga, K. E. Sickafus, A. R. Cleave, and R. W. Grimes, Phys. Rev. B 80, 174101 (2009)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                736,
+                488,
+                776
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[17] J. von Pezold, A. Dick, M. Fri´ak, and J. Neugebauer, Phys. Rev. B 81, 094203 (2010)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                776,
+                488,
+                803
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[18] J. L. Xu, M. van Schilfgaarde, and G. D. Samolyuk, Phys. Rev. Lett. 94, 097201 (2005)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                803,
+                488,
+                829
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[19] F. K¨ormann, A. Dick, B. Grabowski, T. Hickel, and J. Neugebauer, Phys. Rev. B 85, 125104 (2012)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                829,
+                488,
+                854
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[20] Y. Ikeda, A. Seko, A. Togo, and I. Tanaka, unpublished."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                854,
+                488,
+                869
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[21] O. Gr˚an¨as, B. Dutta, S. Ghosh, and B. Sanyal, J. Phys.: Condens. Matter 24, 015402 (2012)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                869,
+                488,
+                895
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "convergence of the SQS properties with respect to the number of atoms. In addition, it is found that each physical property and the inverse of the supercell size of the SQS have a linear relationship. Therefore, the physical properties of the perfectly disordered structure can be estimated by linear extrapolation."
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                65,
+                921,
+                154
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "ACKNOWLEDGMENTS"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                617,
+                193,
+                816,
+                208
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "This study was supported by a Grant-in-Aid for Scientific Research on Innovative Areas “Nano Informatics” (grant number 25106005) from Japan Society for the Promotion of Science (JSPS)."
+                    }
+                ]
+            },
+            "bbox": [
+                511,
+                228,
+                921,
+                287
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[22] T. Yokoyama, F. Oba, A. Seko, H. Hayashi, Y. Nose, and I. Tanaka, Appl. Phys. Express 6, 061201 (2013)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                339,
+                918,
+                367
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[23] K. C. Hass, L. C. Davis, and A. Zunger, Phys. Rev. B 42, 3757 (1990)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                367,
+                918,
+                393
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[24] S. Chen, X. G. Gong, A. Walsh, and S.-H. Wei, Appl. Phys. Lett. 94, 041903 (2009)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                393,
+                918,
+                419
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[25] Z. W. Lu, S.-H. Wei, and A. Zunger, Phys. Rev. B 44, 3387 (1991)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                419,
+                918,
+                446
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[26] A. M. Saitta, S. de Gironcoli, and S. Baroni, Phys. Rev. Lett. 80, 4939 (1998)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                446,
+                918,
+                472
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[27] F. Wang, S.-S. Li, J.-B. Xia, H. Jiang, J. Lin, J. Li, and S.-H. Wei, Appl. Phys. Lett. 91, 061125 (2007)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                472,
+                919,
+                500
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[28] S.-H. Wei and A. Zunger, Phys. Rev. Lett. 76, 664 (1996)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                516,
+                500,
+                916,
+                513
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[29] S.-H. Wei, S. Zhang, and A. Zunger, Appl. Phys. Lett. 72, 3199 (1998)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                516,
+                513,
+                919,
+                539
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[30] S.-H. Wei, S. Zhang, and A. Zunger, J. Appl. Phys. 87, 1304 (2000)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                539,
+                919,
+                565
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[31] L. Bellaiche, S.-H. Wei, and A. Zunger, Appl. Phys. Lett. 70, 3558 (1997)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                564,
+                918,
+                590
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[32] X. Gao and M. S. Daw, Phys. Rev. B 77, 033103 (2008)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                516,
+                590,
+                916,
+                604
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[33] J. Ma and S.-H. Wei, Phys. Rev. B 87, 241201 (2013)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                516,
+                604,
+                908,
+                618
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[34] Y.-L. Lee, J. Kleis, J. Rossmeisl, Y. Shao-Horn, and D. Morgan, Energy Environ. Sci. 4, 3966 (2011)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                618,
+                919,
+                643
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[35] D. O. Scanlon and A. Walsh, Appl. Phys. Lett. 100, 251911 (2012)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                643,
+                918,
+                671
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[36] F. Tasn´adi, B. Alling, C. H¨oglund, G. Wingqvist, J. Birch, L. Hultman, and I. A. Abrikosov, Phys. Rev. Lett. 104, 137601 (2010)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                670,
+                919,
+                710
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[37] J. M. Sanchez, F. Ducastelle, and D. Gratias, Physica A 128, 334 (1984)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                709,
+                919,
+                736
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[38] D. de Fontaine, in Solid State Physics, Vol. 47 (Academic Press, New York, 1994) pp. 33–176."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                736,
+                919,
+                763
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[39] F. Ducastelle, Order and Phase Stability in Alloys (Elsevier Science, 1994)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                763,
+                918,
+                789
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[40] G. L. W. Hart and R. W. Forcade, Phys. Rev. B 77, 224115 (2008)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                789,
+                919,
+                815
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[41] G. L. W. Hart and R. W. Forcade, Phys. Rev. B 80, 014120 (2009)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                815,
+                918,
+                842
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[42] S. Kirkpatrick, C. D. Gelatt, and M. P. Vecchi, Science 220, 671 (1983)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                842,
+                919,
+                868
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[43] S. Kirkpatrick, J. Stat. Phys. 34, 975 (1984)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                868,
+                846,
+                882
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[44] A. Seko and I. Tanaka, J. Phys.: Condens. Matter 26, 115403 (2014)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                882,
+                918,
+                909
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6"
+                    }
+                ]
+            },
+            "bbox": [
+                906,
+                34,
+                919,
+                46
+            ]
+        }
+    ],
+    [
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[45] P. P. Ewald, Ann. Phys. 369, 253 (1921)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                66,
+                392,
+                80
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[46] C. Kittel, Introduction to Solid State Physics, 8th ed. (John Wiley & Sons, Inc., New York, 2004)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                80,
+                488,
+                106
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[47] J. Ziman, Principles of the Theory of Solids, 2nd ed. (Cambridge University Press, London, 1979)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                106,
+                488,
+                133
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[48] A. Seko, clupan, http://sourceforge.net/projects/clupan. [49] A. Seko, J. Am. Ceram. Soc. 93, 1201 (2010)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                133,
+                486,
+                159
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[51] M. E. J. Newman and G. T. Barkema, Monte Carlo Methods in Statistical Physics (Oxford University Press, 1999)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                88,
+                172,
+                488,
+                210
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[50] A. Seko and I. Tanaka, Phys. Rev. B 83, 224111 (2011)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                88,
+                159,
+                486,
+                172
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[52] K. Binder and D. W. Heermann, Monte Carlo Simulation in Statistical Physics (Springer, 1988)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                66,
+                919,
+                93
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[53] M. H. Kalos and P. A. Whitlock, Monte Carlo Methods (John Wiley, 1986)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                514,
+                94,
+                919,
+                119
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[54] N. Metropolis, A. W. Rosenbluth, M. N. Rosenbluth, A. H. Teller, and E. Teller, J. Chem. Phys. 21, 1087 (1953)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                516,
+                119,
+                918,
+                159
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[55] P. E. Bl¨ochl, Phys. Rev. B 50, 17953 (1994)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                159,
+                843,
+                172
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[59] G. Kresse and J. Furthm¨uller, Phys. Rev. B 54, 11169 (1996)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                226,
+                918,
+                251
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[57] J. P. Perdew, K. Burke, and M. Ernzerhof, Phys. Rev. Lett. 77, 3865 (1996)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                186,
+                916,
+                210
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[56] G. Kresse and D. Joubert, Phys. Rev. B 59, 1758 (1999)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                172,
+                916,
+                186
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[58] G. Kresse and J. Hafner, Phys. Rev. B 47, 558 (1993)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                517,
+                212,
+                908,
+                226
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7"
+                    }
+                ]
+            },
+            "bbox": [
+                908,
+                34,
+                918,
+                46
+            ]
+        }
+    ]
+]

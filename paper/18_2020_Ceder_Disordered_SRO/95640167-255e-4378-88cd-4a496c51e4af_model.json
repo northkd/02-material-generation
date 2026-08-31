@@ -1,0 +1,2120 @@
+[
+    [
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.024,
+                0.264,
+                0.058,
+                0.718
+            ],
+            "angle": 0,
+            "content": "arXiv:2005.06553v2 [stat.CO] 19 Jun 2020"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.586,
+                0.223,
+                0.846,
+                0.236
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "doc_title",
+            "bbox": [
+                0.119,
+                0.094,
+                0.882,
+                0.142
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.415,
+                0.165,
+                0.584,
+                0.18
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.415,
+                0.181,
+                0.585,
+                0.195
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.083,
+                0.223,
+                0.491,
+                0.326
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.231,
+                0.336,
+                0.344,
+                0.349
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.084,
+                0.355,
+                0.466,
+                0.371
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.083,
+                0.375,
+                0.491,
+                0.45
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.184,
+                0.457,
+                0.381,
+                0.486
+            ],
+            "angle": 0,
+            "content": "\\[\n| \\mathbf {A} | ^ {- 1} = | \\mathbf {A} | ^ {- 1} \\int d ^ {n} \\mathbf {x} p (\\mathbf {x})\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.205,
+                0.487,
+                0.39,
+                0.587
+            ],
+            "angle": 0,
+            "content": "\\begin{array}{l} = \\int d ^ {n} \\mathbf {x} p (\\mathbf {A x}) \\\\ = \\int d ^ {n} \\mathbf {x} q (\\mathbf {x}) \\frac {p (\\mathbf {A x})}{q (\\mathbf {x})} \\\\ = \\mathbb {E} _ {\\mathbf {x} \\sim q} \\left[ \\frac {p (\\mathbf {A x})}{q (\\mathbf {x})} \\right] \\end{array}\\tag{1}"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.085,
+                0.593,
+                0.451,
+                0.618
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.082,
+                0.619,
+                0.491,
+                0.726
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.084,
+                0.731,
+                0.499,
+                0.892
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\left| \\mathbf {A} \\right| ^ {- 1} = \\mathbb {E} _ {\\mathbf {x} \\sim \\mathcal {N}} \\left[ \\frac {\\mathcal {N} (\\mathbf {A x})}{\\mathcal {N} (\\mathbf {x})} \\right] \\\\ = \\mathbb {E} _ {\\mathbf {x} \\sim \\mathcal {N}} \\left[ \\exp \\left(\\frac {1}{2} \\left[ | | \\mathbf {x} | | ^ {2} - | | \\mathbf {A x} | | ^ {2} \\right]\\right) \\right] \\\\ = \\mathbb {E} _ {\\mathbf {s} \\sim S ^ {n - 1}} \\left[ \\mathbb {E} _ {r \\sim \\chi (n)} \\left[ \\exp \\left(\\frac {1}{2} \\left[ | | \\mathbf {s r} | | ^ {2} - | | \\mathbf {A s r} | | ^ {2} \\right]\\right) \\right] \\right] \\\\ = \\mathbb {E} _ {\\mathbf {s} \\sim S ^ {n - 1}} \\left[ \\mathbb {E} _ {r \\sim \\chi (n)} \\left[ \\exp \\left(\\frac {r ^ {2}}{2} \\left[ 1 - | | \\mathbf {A s} | | ^ {2} \\right]\\right) \\right] \\right] \\\\ = \\mathbb {E} _ {\\mathbf {s} \\sim S ^ {n - 1}} \\left[ | | \\mathbf {A s} | | ^ {- n} \\right] \\end{array} \\tag {2}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.082,
+                0.9,
+                0.491,
+                0.932
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.576,
+                0.236,
+                0.814,
+                0.366
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.507,
+                0.383,
+                0.914,
+                0.432
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.507,
+                0.453,
+                0.855,
+                0.467
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.605,
+                0.474,
+                0.815,
+                0.499
+            ],
+            "angle": 0,
+            "content": "\\left| \\mathbf {A} \\right| = \\mathbb {E} _ {\\mathbf {s} \\sim S ^ {n - 1}} \\left[ \\left| \\left| \\mathbf {A} ^ {- 1} \\mathbf {s} \\right| \\right| ^ {- n} \\right]\\tag{3}"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.506,
+                0.505,
+                0.914,
+                0.535
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.638,
+                0.545,
+                0.784,
+                0.559
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.505,
+                0.564,
+                0.916,
+                0.747
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.648,
+                0.756,
+                0.775,
+                0.77
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.506,
+                0.775,
+                0.915,
+                0.868
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.634,
+                0.876,
+                0.79,
+                0.889
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.506,
+                0.893,
+                0.915,
+                0.933
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.325,
+                0.236,
+                0.404,
+                0.249
+            ],
+            "latex": "\\textbf { A } \\in \\mathbf { \\bar { \\mathbb { R } } } ^ { n \\times n }",
+            "score": 0.9156
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.164,
+                0.26,
+                0.358,
+                0.275
+            ],
+            "latex": "( \\mathbf { A } ) | ^ { - 1 } = \\mathbb { E } _ { \\mathbf { s } \\sim S ^ { n - 1 } } \\left\\lceil | \\mathbf { \\bar { A } s } | | ^ { - n } \\right\\rceil ,",
+            "score": 0.9328
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.115,
+                0.299,
+                0.315,
+                0.313
+            ],
+            "latex": "( \\mathbf { A } ) | ^ { - 1 } = \\mathbb { E } _ { \\mathbf { x } \\sim q } \\left[ p \\left( \\dot { \\mathbf { A } } \\mathbf { \\bar { x } } \\right) / \\dot { q } \\left( \\mathbf { x } \\right) \\right]",
+            "score": 0.9149
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.202,
+                0.314,
+                0.215,
+                0.326
+            ],
+            "latex": "q",
+            "score": 0.5877
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.404,
+                0.301,
+                0.416,
+                0.313
+            ],
+            "latex": "q",
+            "score": 0.5127
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.364,
+                0.301,
+                0.376,
+                0.313
+            ],
+            "latex": "p",
+            "score": 0.6036
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.257,
+                0.355,
+                0.464,
+                0.371
+            ],
+            "latex": "\\left. \\mathbf { A } \\right. ^ { - 1 } = \\mathbb { E } _ { \\mathbf { x } \\sim q } \\left[ p \\left( \\mathbf { A x } \\right) / q \\left( \\mathbf { x } \\right) \\right]",
+            "score": 0.8732
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.131,
+                0.375,
+                0.204,
+                0.388
+            ],
+            "latex": "\\mathbf { A } \\in \\mathbb { R } ^ { n \\times n }",
+            "score": 0.9159
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.359,
+                0.375,
+                0.381,
+                0.39
+            ],
+            "latex": "| \\mathbf { A } |",
+            "score": 0.6024
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.189,
+                0.39,
+                0.204,
+                0.403
+            ],
+            "latex": "\\mathbf { A }",
+            "score": 0.5936
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.086,
+                0.405,
+                0.108,
+                0.419
+            ],
+            "latex": "\\mathbb { R } ^ { n }",
+            "score": 0.7939
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.24,
+                0.393,
+                0.254,
+                0.405
+            ],
+            "latex": "p",
+            "score": 0.5724
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.162,
+                0.408,
+                0.175,
+                0.42
+            ],
+            "latex": "q",
+            "score": 0.6075
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.282,
+                0.392,
+                0.295,
+                0.405
+            ],
+            "latex": "q",
+            "score": 0.5888
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.252,
+                0.593,
+                0.449,
+                0.617
+            ],
+            "latex": "\\left| \\mathbf { A } \\right| ^ { - 1 } = \\mathbb { E } _ { \\mathbf { s } \\sim S ^ { n - 1 } } \\left[ \\left| \\left| \\mathbf { A } \\mathbf { s } \\right| \\right| ^ { - n } \\right]",
+            "score": 0.9418
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.129,
+                0.62,
+                0.216,
+                0.634
+            ],
+            "latex": "q = p = { \\mathcal { N } } _ { : }",
+            "score": 0.9256
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.269,
+                0.619,
+                0.312,
+                0.634
+            ],
+            "latex": "\\mathcal { N } ( \\mathbf { x } )",
+            "score": 0.8905
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.2,
+                0.65,
+                0.278,
+                0.665
+            ],
+            "latex": "\\mathbb { E } _ { \\mathbf { s } \\sim S ^ { n - 1 } } \\left[ \\cdot \\right]",
+            "score": 0.9391
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.237,
+                0.679,
+                0.312,
+                0.696
+            ],
+            "latex": "\\mathbb { E } _ { r \\sim \\chi ( n ) } \\left[ \\cdot \\right]",
+            "score": 0.9393
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.15,
+                0.9,
+                0.271,
+                0.917
+            ],
+            "latex": "\\left| \\mathbf { A } \\right| ^ { - 1 } \\ = \\ \\left| \\mathbf { A } ^ { - 1 } \\right|",
+            "score": 0.9376
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.51,
+                0.406,
+                0.581,
+                0.42
+            ],
+            "latex": "\\lVert \\mathbf { A } ^ { - 1 } \\mathbf { s } \\rVert ^ { - n }",
+            "score": 0.9195
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.809,
+                0.716,
+                0.833,
+                0.731
+            ],
+            "latex": "| \\mathbf { A } |",
+            "score": 0.7535
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.589,
+                0.225,
+                0.844,
+                0.236
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.122,
+                0.096,
+                0.881,
+                0.116
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.266,
+                0.123,
+                0.732,
+                0.14
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.418,
+                0.166,
+                0.581,
+                0.18
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.416,
+                0.183,
+                0.584,
+                0.195
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.102,
+                0.225,
+                0.488,
+                0.236
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.238,
+                0.321,
+                0.248
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.409,
+                0.238,
+                0.489,
+                0.249
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.25,
+                0.488,
+                0.262
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.262,
+                0.162,
+                0.275
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.359,
+                0.263,
+                0.487,
+                0.273
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.276,
+                0.488,
+                0.286
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.288,
+                0.488,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.3,
+                0.114,
+                0.312
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.316,
+                0.301,
+                0.364,
+                0.312
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.377,
+                0.301,
+                0.403,
+                0.312
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.416,
+                0.301,
+                0.488,
+                0.312
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.313,
+                0.202,
+                0.325
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.215,
+                0.313,
+                0.325,
+                0.325
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.232,
+                0.337,
+                0.341,
+                0.349
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.085,
+                0.356,
+                0.252,
+                0.37
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.101,
+                0.376,
+                0.129,
+                0.389
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.208,
+                0.377,
+                0.358,
+                0.388
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.382,
+                0.377,
+                0.488,
+                0.388
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.391,
+                0.188,
+                0.404
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.205,
+                0.391,
+                0.239,
+                0.404
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.254,
+                0.391,
+                0.282,
+                0.404
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.295,
+                0.391,
+                0.489,
+                0.404
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.108,
+                0.406,
+                0.161,
+                0.419
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.176,
+                0.406,
+                0.488,
+                0.419
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.422,
+                0.488,
+                0.433
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.436,
+                0.15,
+                0.45
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.599,
+                0.248,
+                0.612
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.101,
+                0.62,
+                0.128,
+                0.634
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.216,
+                0.621,
+                0.266,
+                0.633
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.315,
+                0.62,
+                0.488,
+                0.634
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.637,
+                0.488,
+                0.649
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.088,
+                0.652,
+                0.197,
+                0.663
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.282,
+                0.652,
+                0.488,
+                0.664
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.667,
+                0.488,
+                0.679
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.088,
+                0.682,
+                0.234,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.317,
+                0.682,
+                0.489,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.696,
+                0.488,
+                0.71
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.712,
+                0.348,
+                0.724
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.904,
+                0.143,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.272,
+                0.904,
+                0.488,
+                0.916
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.088,
+                0.919,
+                0.488,
+                0.93
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.385,
+                0.912,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.509,
+                0.396,
+                0.912,
+                0.407
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.584,
+                0.409,
+                0.911,
+                0.419
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.42,
+                0.726,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.455,
+                0.853,
+                0.466
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.507,
+                0.912,
+                0.52
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.522,
+                0.572,
+                0.534
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.639,
+                0.546,
+                0.782,
+                0.558
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.527,
+                0.567,
+                0.911,
+                0.579
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.582,
+                0.911,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.597,
+                0.912,
+                0.609
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.611,
+                0.912,
+                0.624
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.628,
+                0.911,
+                0.639
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.643,
+                0.911,
+                0.654
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.657,
+                0.912,
+                0.669
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.673,
+                0.912,
+                0.685
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.687,
+                0.912,
+                0.7
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.703,
+                0.912,
+                0.715
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.719,
+                0.806,
+                0.73
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.835,
+                0.718,
+                0.914,
+                0.73
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.732,
+                0.783,
+                0.745
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.651,
+                0.757,
+                0.771,
+                0.77
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.526,
+                0.777,
+                0.912,
+                0.79
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.793,
+                0.911,
+                0.805
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.808,
+                0.911,
+                0.82
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.823,
+                0.912,
+                0.835
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.838,
+                0.911,
+                0.85
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.509,
+                0.852,
+                0.858,
+                0.866
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.636,
+                0.877,
+                0.786,
+                0.89
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.526,
+                0.895,
+                0.912,
+                0.905
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.907,
+                0.911,
+                0.918
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.92,
+                0.911,
+                0.931
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.084,
+                0.072,
+                0.491,
+                0.099
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.239,
+                0.108,
+                0.336,
+                0.121
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.125,
+                0.49,
+                0.163
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.163,
+                0.49,
+                0.213
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.213,
+                0.49,
+                0.25
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.25,
+                0.49,
+                0.3
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.301,
+                0.489,
+                0.338
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.339,
+                0.489,
+                0.364
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.364,
+                0.489,
+                0.414
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.414,
+                0.49,
+                0.464
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.094,
+                0.465,
+                0.49,
+                0.502
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.087,
+                0.503,
+                0.49,
+                0.54
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.087,
+                0.54,
+                0.49,
+                0.577
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.087,
+                0.578,
+                0.489,
+                0.615
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.087,
+                0.615,
+                0.49,
+                0.652
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.087,
+                0.653,
+                0.491,
+                0.691
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.087,
+                0.075,
+                0.489,
+                0.085
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.085,
+                0.086,
+                0.122,
+                0.098
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.241,
+                0.109,
+                0.334,
+                0.121
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.125,
+                0.489,
+                0.137
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.139,
+                0.488,
+                0.149
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.152,
+                0.382,
+                0.162
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.164,
+                0.488,
+                0.174
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.175,
+                0.489,
+                0.187
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.19,
+                0.488,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.202,
+                0.322,
+                0.212
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.214,
+                0.489,
+                0.225
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.227,
+                0.489,
+                0.238
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.239,
+                0.269,
+                0.249
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.252,
+                0.488,
+                0.262
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.265,
+                0.488,
+                0.275
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.278,
+                0.489,
+                0.288
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.29,
+                0.316,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.303,
+                0.489,
+                0.313
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.315,
+                0.488,
+                0.326
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.327,
+                0.346,
+                0.337
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.34,
+                0.489,
+                0.351
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.353,
+                0.465,
+                0.363
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.365,
+                0.488,
+                0.376
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.378,
+                0.489,
+                0.389
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.117,
+                0.39,
+                0.488,
+                0.402
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.403,
+                0.252,
+                0.413
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.415,
+                0.488,
+                0.425
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.428,
+                0.489,
+                0.438
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.441,
+                0.488,
+                0.451
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.454,
+                0.266,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.465,
+                0.489,
+                0.477
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.478,
+                0.489,
+                0.49
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.491,
+                0.236,
+                0.501
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.088,
+                0.504,
+                0.488,
+                0.514
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.515,
+                0.489,
+                0.527
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.529,
+                0.27,
+                0.539
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.088,
+                0.542,
+                0.489,
+                0.552
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.554,
+                0.488,
+                0.565
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.566,
+                0.309,
+                0.576
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.578,
+                0.488,
+                0.59
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.591,
+                0.488,
+                0.602
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.604,
+                0.411,
+                0.615
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.088,
+                0.617,
+                0.488,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.63,
+                0.488,
+                0.64
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.641,
+                0.214,
+                0.652
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.654,
+                0.489,
+                0.666
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.667,
+                0.491,
+                0.678
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.68,
+                0.38,
+                0.69
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]
