@@ -1,7 +1,7 @@
 # 新颖性核验材料：任意字段掩码下的组成—结构联合补全
 
-**日期**：2026-08-31  
-**状态**：文献检索完成；跨模型裁决不可用，因此下述新颖性结论均为“基于文献的暂定判断”，不是正式审查结论。  
+**日期**：2026-09-01
+**状态**：第五次 `agy` 公开主题文献检索完成；跨模型裁决不可用，因此下述新颖性结论均为“基于文献的暂定判断”，不是正式审查结论。
 **审查标记**：`REVIEW_UNAVAILABLE`。Gemini 仅用于文献发现，没有参与方案评价；本轮没有运行 pilot。
 
 ## 1. 拟议方法
@@ -91,6 +91,22 @@ E\cap\{\mathrm{Li},\mathrm{Na},\mathrm{K}\}\ne\varnothing.
 - **待证差异**：同一补全接口内区分形式可行、训练分布支持和热力学/实验未知三层语义。
 - **限制**：形式证书不能证明稳定、固溶范围、相比例或合成概率。
 
+### C7：实验可寻址宏观态 + 潜在微观构型边缘化
+
+对无序候选，实验通常可调节和复现的是由实际相内组成、相/母体骨架、平均占位、缺陷统计、SRO/PDF 以及可选工艺窗口定义的宏观统计态 \(A\)，而不是某一个逐原子显式超胞 \(X\)。若 \(Q\) 是具有已声明分辨率的实验观测，\(U\) 是工艺/历史上下文，则合理的生成与评分语义应当对不可识别的微观构型边缘化：
+
+\[
+p_\theta(A,Q\mid C,U)=\sum_{X\in\Omega(A)}
+p(Q\mid X,A,U)\,p_\theta(X,A\mid C,U),
+\]
+
+而不是将任意一个展开的 \(X\) 当作唯一真值。在指定观测类型和容差后无法区分的构型，应当属于同一 observational-equivalence class；候选的概率、权重和统计量应对等价的超胞选择与扩展方式保持一致。
+
+- **暂定新颖性**：作为科学语义是必要修正；作为系统/表示贡献约 4/10，不应单独宣称算法新颖。
+- **文献边界**：[Learning Crystallographic Disorder](https://doi.org/10.1002/adma.202514226) 说明平均无序记录的普遍性，[Szymanski et al.](https://doi.org/10.1021/acs.chemmater.2c03827) 说明平均占位不足以取代 SRO—局域松弛耦合，[Fallon et al.](https://doi.org/10.1021/jacs.4c14466) 与 [Landgraf et al.](https://doi.org/10.1021/jacs.5c02784) 分别表明无序依赖组成/淬火历史和可由机械化学路径达到。这些是科学动机，不是新算法证据。
+- **只有以下机制才可能产生算法新意**：新的 observational-equivalence/quotient 表示；对微观构型的一致边缘化；跨超胞尺寸和表示的概率/可观测量校准；或将缺失、噪声与历史依赖明确建模的 process-uncertainty inference。
+- **限制**：没有可辩护的 target measure 时，只能输出无权代表性构型集；它不自动等于 Boltzmann/热力学系综。单相格点无序、多相混合和工艺诱导的亚稳态也必须分开。详细科学理由见[中文文档](./DISORDER_RATIONALE_LITERATURE_20260901.md)和 [English document](./DISORDER_RATIONALE_LITERATURE_20260901_en.md)。
+
 ## 3. 已核验的最近工作
 
 | 工作 | 年份 | 已核验标识 | 与本方法的直接重叠 | 尚未覆盖的候选增量 |
@@ -134,9 +150,13 @@ E\cap\{\mathrm{Li},\mathrm{Na},\mathrm{K}\}\ne\varnothing.
 9. “首次联合 masked 原子身份与连续结构/晶胞并输出变量组成无序系综”；
 10. “首次由 PXRD/PDF/RDF 类条件反演生成结构”；
 11. “首次把部分占有或固定组成变成精确计数显式构型”；
-12. “模型候选组成分布就是固溶范围或合成概率”。
+12. “模型候选组成分布就是固溶范围或合成概率”；
+13. “模型输出的某个显式构型可以被实验逐原子精确合成或复制”；
+14. “无序本身必然改善离子输运、稳定性或任何其他性能”；
+15. “ICSD 中无序记录的比例可直接外推为所有材料、含 Li/Na/K 材料或快离子导体的真实比例”；
+16. “代表性构型集天然等于 Boltzmann 系综、平衡热力学分布或实验后验”。
 
-扩展检索后，C1–C6 的组件几乎都已有直接先例。“任意字段补全”受 CrystaLLM/CrystalTextLLM/CrystalFormer/Wyckoff 系方法和 inpainting 压缩；C2/C3 最危险的是 MatterGen chemical-system 条件与 CrystalFormer 的 possible-element mask、variable N、结构条件元素替换；C3–C5 最危险的是 JANUS；观测逆生成由 XRDiff/PXRDGen/CbLDM 覆盖；平均占有到显式构型由 LLZO workflow、SOD/SQS/ZDD 和枚举覆盖。即使没有一篇工作完整覆盖 C1–C6，把已知模块全部拼入一个接口也不构成新颖性。唯一仍待证的是无 reference lattice、无 target energy/potential、组成/原子数/拓扑未知条件下的真正变维联合推断机制。
+扩展检索后，C1–C7 的组件几乎都已有直接先例或明确的非算法性科学语义。“任意字段补全”受 CrystaLLM/CrystalTextLLM/CrystalFormer/Wyckoff 系方法和 inpainting 压缩；C2/C3 最危险的是 MatterGen chemical-system 条件与 CrystalFormer 的 possible-element mask、variable N、结构条件元素替换；C3–C5 最危险的是 JANUS；观测逆生成由 XRDiff/PXRDGen/CbLDM 覆盖；平均占有到显式构型由 LLZO workflow、SOD/SQS/ZDD 和枚举覆盖；C7 的宏观态/潜变量观点首先是科学对象的纠正，不是现成的新颖性。即使没有一篇工作完整覆盖 C1–C7，把已知模块全部拼入一个接口也不构成新颖性。仍待证的是无 reference lattice、无 target energy/potential、组成/原子数/拓扑未知条件下的真正变维联合推断机制，以及上述 quotient/边缘化/跨超胞校准/工艺不确定性中的实质新机制。
 
 ## 5. 决定性 MVE 与查新边界
 
@@ -157,6 +177,7 @@ MVE 必须同时包含：
 - **无 reference lattice/energy、未知组成/原子数/拓扑时的变维回溯 + 按需显式候选集合**：最窄假设暂定 5/10；必须有新 sampler/representation，不能是 CrystalFormer+JANUS+ILP 拼接。
 - **按需有序—无序细化 + 精确计数交换**：暂定 3.5/10；JANUS、LLZO workflow、ZDD-SQS、SQS/Kawasaki 和 DMFlow/Dis-GEN 已覆盖关键部分，只能作为可消融能力保留。
 - **条件可行性编译器**：暂定 4/10，主要是系统贡献。
+- **实验可寻址宏观态 + 潜在微观构型边缘化**：科学语义正确；作为系统/表示贡献暂定约 4/10。除非实现可实证的 quotient/observational-equivalence 表示、一致边缘化、跨超胞校准或 process-uncertainty inference，否则只是正确的输出语义。
 - **组成/占位区间**：只作为可选条件和整数可行性测试，不再作为核心新颖性。
 - **配方/工艺→最终相**：未来独立扩展；当前缺训练靶、失败实验和热力学裁判。
 - **建议**：NOVELTY NOT ESTABLISHED。先把 MVE 当作机制去留实验；若相对 CrystalFormer、JANUS、直接 infilling、朴素 descriptor search/guidance 和传统显式构型方法没有机制相关增量，则把联合补全降为工程接口。该结论是执行者基于文献的暂定定位，不是跨模型 jury verdict。
@@ -173,9 +194,12 @@ MVE 必须同时包含：
 8. XRDiff 的 elemental constituents 与 total atom count 精确提供了多少化学信息；若本项目不支持实验观测 \(Q\)，它应作为邻近先例而非强行加入首版任务。
 9. 在固定 parent/composition/occupancy/SRO 时，LLZO workflow、ZDD-SQS、SOD/SQS/MCMC 是否已经实质覆盖 exact-count refinement；新方法能改善哪个质量—多样性—成本 Pareto？
 10. 所谓“系综”究竟逼近数据分布、Boltzmann 分布、SQS 目标还是无权候选集合？如果没有权重与校准，是否只能称 candidate set？
+11. **Target measure** 是数据分布、最大熵分布、Boltzmann 分布、观测后验、给定工艺的条件分布，还是无权代表集？它如何定义、归一、采样和校准，又能支持哪些宏观可观测量？
+12. **Process dependence** 如何处理？当退火温度、淬火/冷却速率、球磨、老化和装置历史 \(U\) 缺失或变化时，模型是显式条件化、边缘化还是报告 OOD/不可识别？不同工艺导致的不同亚稳态不能被合并成一个无历史标签。
+13. **Phase/microstate identifiability** 如何证明？当 \(Q\) 无法区分单相格点无序、多相混合或多个局域构型时，应输出哪个等价类/不确定性？基准是评分宏观观测一致性，还是不合理地要求恢复某个任意的“真值超胞”？
 
 ## 8. 审查与诚信状态
 
 当前执行模型与默认 Codex reviewer 同属 OpenAI 模型族，不能构成独立跨模型质量裁决；用户限定 Gemini 只用于文献调研，不用于方案审查。因此本轮保持 **REVIEW_UNAVAILABLE**，不伪造 jury 排名。
 
-本轮按用户要求用 `agy` 的 `gemini-3.7-flash-high` 做了四条通用主题扩展检索，三条返回候选、一条空返回；没有把完整项目方案发送给外部 Gemini。所有进入本档案的新条目均回到 arXiv、DOI 或出版社来源核验。Gemini 的 CrystalFormer、ZDD-SQS 标识和 LLZO 页码曾出现错误，已经纠正，详见 [GEMINI_LITERATURE_EXPANSION_20260831.md](./GEMINI_LITERATURE_EXPANSION_20260831.md)。CrystalTextLLM 的 arXiv:2402.04379 已通过本地 helper 核验；Wyckoff Transformer 使用本地全文；WyckoffAUGen 已由 ICLR 官方页面和正文确认，但本地 `verify_papers.py` 的题名检索仍返回 pending，因此保留 `[HELPER-PENDING]`。损坏/错配的本地文献继续排除。没有运行 pilot，没有实验结果，也没有证据支持把生成候选解释为稳定相、固溶范围、相分数、合成概率或最终工艺产物。
+本轮按用户要求用 `agy` 的 `gemini-3.7-flash-high` 完成了**第五次**公开、通用主题扩展检索：在前四条算法相关检索之后，追加“无法精准复制单个无序微观构型，为何仍研究无序”的科学动机检索。没有把完整项目方案发送给外部 Gemini，Gemini 也没有参与方案或新颖性审查。所有进入本档案的新条目均回到 arXiv、DOI 或出版社来源核验。第五次检索的理由、反例、证据边界与完整纠错见[中文文档](./DISORDER_RATIONALE_LITERATURE_20260901.md)和 [English document](./DISORDER_RATIONALE_LITERATURE_20260901_en.md)；Gemini 的所有元数据错误继续统一记录于 [GEMINI_LITERATURE_EXPANSION_20260831.md](./GEMINI_LITERATURE_EXPANSION_20260831.md)。CrystalTextLLM 的 arXiv:2402.04379 已通过本地 helper 核验；Wyckoff Transformer 使用本地全文；WyckoffAUGen 已由 ICLR 官方页面和正文确认，但本地 `verify_papers.py` 的题名检索仍返回 pending，因此保留 `[HELPER-PENDING]`。损坏/错配的本地文献继续排除。没有运行 pilot，没有实验结果，也没有证据支持把生成候选解释为稳定相、固溶范围、相分数、合成概率或最终工艺产物。
