@@ -1,4 +1,4 @@
-# 可直接发给 Fable 5.1 的提示词
+
 
 请接手研究这个 GitHub 仓库：https://github.com/northkd/material-generation ，读取 main 分支。
 
