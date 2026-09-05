@@ -1,0 +1,6 @@
+# Python 3.10, Linux x86_64, CPU only. Exact transitive lock is generated offline.
+torch==2.5.1+cpu
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+pymatgen==2024.11.13

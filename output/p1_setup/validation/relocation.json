@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "verified_archive_entries": 626,
+  "new_path": "/tmp/tqpc-hpc-relocation-WvmwW27C",
+  "fresh_environment_created_at_final_path": true,
+  "install_no_index": true,
+  "old_checkpoint_loaded": true,
+  "sampling_from_unrelated_cwd": "/tmp",
+  "sample_manifest": {
+    "schema": "tqpc-p1-run-v1",
+    "run_id": "relocation-checkpoint-load",
+    "started_utc": "2026-09-05T08:43:36.808466+00:00",
+    "state": "COMPLETED",
+    "evidence_status": "SMOKE_ONLY",
+    "command": [
+      "/tmp/tqpc-hpc-relocation-WvmwW27C/p1_cpu/run.py",
+      "sample",
+      "--threads",
+      "2",
+      "--run-id",
+      "relocation-checkpoint-load",
+      "--data",
+      "/tmp/tqpc-hpc-relocation-WvmwW27C/output/data/mp20-alkali-smoke",
+      "--checkpoint",
+      "/tmp/tqpc-hpc-relocation-WvmwW27C/output/runs/p1-cpu-real-train-final/checkpoint-step-00000012.pt",
+      "--config",
+      "/tmp/tqpc-hpc-relocation-WvmwW27C/p1_cpu/configs/real_data_smoke.json"
+    ],
+    "config": {
+      "status": "SMOKE_ONLY",
+      "seed": 49827101,
+      "model": {
+        "width": 32,
+        "layers": 1,
+        "heads": 4
+      },
+      "train": {
+        "steps": 12,
+        "batch_size": 8,
+        "lr": 0.001,
+        "log_every": 4,
+        "checkpoint_every": 12
+      },
+      "sample": {
+        "n_atoms": 4,
+        "count": 3,
+        "batch_size": 3,
+        "nfe": [
+          4,
+          8
+        ],
+        "reference_nfe": 16
+      },
+      "metrics": {
+        "neighbors": 6,
+        "permutations": 9,
+        "c2st_folds": 3
+      }
+    },
+    "hardware": {
+      "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.39",
+      "glibc": [
+        "glibc",
+        "2.39"
+      ],
+      "python": "3.10.21 (main, Aug 25 2026, 14:01:09) [Clang 22.1.3 ]",
+      "torch": "2.5.1+cpu",
+      "cuda_build": null,
+      "affinity_cpus": 2,
+      "threads": 2,
+      "hostname": "VM-0-13-ubuntu",
+      "pbs_job_id": null,
+      "precision": "float32"
+    },
+    "model_identity": "independent_shared_flow_engineering_v1",
+    "official_backbone_reproduced": false,
+    "p1b_complete": false,
+    "p2_authorized_by_result": false,
+    "code_files": {
+      "run.py": "ce109a00f14987027d24dd0b0bbf30718cf85ad0e82e0ca1c43c0b6f2a07cf20",
+      "scripts/build_bundle.py": "c4e5a4add9fa72057b3fba100c677561914d1c25d9722e275b854da3ef012341",
+      "scripts/download_data.py": "c8489a0c80463f7b3bb1334b68f85f936df3d96e5d80e6bc421c6df9eaef9089",
+      "scripts/download_offline.py": "a3439c2d039cdd76a10f72daac9c914a101c77529be28e4fa5f0e621b17c9f76",
+      "scripts/run_seeds.py": "dbb2ba945810d21f38682592a9a0dd4eca11b63e55685ac4abbe01f23ad28c0d",
+      "tests/test_pipeline.py": "d1c0804acaa844ee199574a291fbc2098519a7919b0e39b70d2835bd7ee69fb0",
+      "tqpc_p1/__init__.py": "ea79c8f90ccb5a6203323e63b60d5c483adc5fa59aab0edfdbbaf45ee8479744",
+      "tqpc_p1/data.py": "d22e035688604945fd502b67d4a3a318c5be3bb584dcaa6c61468a1bd2cba329",
+      "tqpc_p1/io.py": "9441d82d754a7e26b4134cd1f00df4af1cf740b2d0c7ffd4132b2838e929b70e",
+      "tqpc_p1/metrics.py": "ada79efcc98cc4a4bffbb08308dfc4e4fe29b16bdd2d3136af2179b1f2b36b93",
+      "tqpc_p1/model.py": "dcdbb2aff3689f5502a6a41d3617094d9dc0f9269ec7f26915f1f5ef20166e06",
+      "tqpc_p1/p0metrics.py": "f3c9208acfabb36d40decc7b02796b84ab5507c546a21a63d8279d13305c5f89",
+      "tqpc_p1/runner.py": "633abdb6a866290bd4642f5dd5b7e41056bc7cc25890671eabce49de7686e214"
+    },
+    "finished_utc": "2026-09-05T08:43:39.695466+00:00",
+    "wall_seconds": 2.887024265990476,
+    "peak_rss_mib": 315.57421875
+  },
+  "finished_utc": "2026-09-05T08:43:40.237607+00:00",
+  "limitation": "Relocation on local Ubuntu, not an actual RHEL or PBS execution"
+}

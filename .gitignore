@@ -3,3 +3,13 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Local agent configuration
+.agents/
+.codex/
+
+# Generated offline runtime; source, manifests and checksums remain tracked
+output/p1_cpu_hpc_bundle.tar.gz
+
+# Cloud-mount deletion bookkeeping
+*.alist_to_delete

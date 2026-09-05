@@ -1,0 +1,47 @@
+{
+  "kind": "real_mp20",
+  "status": "ENGINEERING_SUBSET",
+  "limit_per_split": 32,
+  "original_commit": "7121d159826efa2ba9500bf299250d96da37f146",
+  "preprocessing": {
+    "ordered": true,
+    "alkali": [
+      "Li",
+      "Na",
+      "K"
+    ],
+    "primitive_sites_max": 20,
+    "symprec": 0.01,
+    "angle_tolerance": 5.0,
+    "reduction": "pymatgen Niggli then sorted sites",
+    "lattice_gauge": "positive lower Cholesky of row-cell Gram matrix",
+    "dedup": "material IDs checked; structural near-duplicate audit remains required before P1b"
+  },
+  "counts": {
+    "train": {
+      "scanned": 152,
+      "accepted": 32,
+      "rejected_no_Li_Na_K": 120
+    },
+    "val": {
+      "scanned": 212,
+      "rejected_no_Li_Na_K": 180,
+      "accepted": 32
+    },
+    "test": {
+      "scanned": 194,
+      "rejected_no_Li_Na_K": 162,
+      "accepted": 32
+    }
+  },
+  "files": {
+    "train": "6fa4a93a5db8c10752a49fcf5465d449be97c35ce14fab137078ab8610e9d226",
+    "val": "1797fc8d43319f71ce80d3a00d9e8ea5b5bde60c94af104c7f899b5df5ba6db7",
+    "test": "965929a6351b533c864d4b142f8aad99303dbdb0265cbbfcf574b0ea88e1dfdc"
+  },
+  "raw_files": {
+    "train": "9c5a34b3684ff4b86d87a86c1c42298d1d28322ea0f03059d9e80ab6a2b729a7",
+    "val": "68e101e777c168429d84feb5bf1c5432f1a1b625884f72499c54c4d68e7ee73a",
+    "test": "6d63e5d7a607866d94014b3e8ae34f0b9f4d6a2b2332bbc50fd3ec976f487231"
+  }
+}

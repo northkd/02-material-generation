@@ -1,0 +1,8 @@
+{
+  "status": "SMOKE_ONLY",
+  "seed": 49827101,
+  "model": {"width": 32, "layers": 1, "heads": 4},
+  "train": {"steps": 12, "batch_size": 8, "lr": 0.001, "log_every": 4, "checkpoint_every": 12},
+  "sample": {"n_atoms": 4, "count": 3, "batch_size": 3, "nfe": [4, 8], "reference_nfe": 16},
+  "metrics": {"neighbors": 6, "permutations": 9, "c2st_folds": 3}
+}

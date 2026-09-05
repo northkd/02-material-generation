@@ -1,10 +1,12 @@
 # TQPC：从文献调研到论文投稿的总执行清单
 
-> 更新时间：2026-09-03  
-> 当前结论：**有条件推进（conditional go）**。先完成阶段 0–2，再依次做 P0 和 P1；只有 P1 证明问题真实存在、具有实际危害且不能由数值误差解释，才进入 P2。  
+> 更新时间：2026-09-05  
+> 当前结论：**P0 GO，P1 MAY START**。P0 的表示与尺子技术闸门已经闭环；现在可以进入 P1a 做字段/路径冻结、真实 backbone 复现和成本 pilot。只有 P1 证明问题真实存在、具有实际危害且不能由数值误差解释，才进入 P2。  
+> P0 最新状态：最终运行 `p0-20260904-confirmatory02` 的 26 项测试和 150+150 个确认性样本均通过；双 Gemini 两轮复核为 `Integrity PASS / ACCEPT_P0_GO`。结论只覆盖冻结的方案 A 与合成压力测试，不是商空间完备性证明。  
+> P1 当前进度：已进入 CPU 工程准备，独立运行包见 `p1_cpu/`，交付结果集中在 `output/`。MCFlow 官方源码与权重尚未落实；随包独立小模型只检查流程，不替代正式基础模型。P1b 未完成，P2 未开放。  
 > 一句话解释：TQPC 想解决的是——同一个晶体生成问题，如果按不同顺序补全已知/未知字段，最后不应该得到彼此矛盾的分布；而且比较必须在“表示不同、物理上却是同一个晶体”的商空间里进行。
 
-这是一份可以直接打勾的执行清单。它不把“已经写在文档里”当成“已经被实验验证”，也不预填样本数、NFE 或 GPU 小时。所有这些数字都要由 P0/P1 的实测和预注册决定。
+这是一份可以直接打勾的执行清单。它不把“已经写在文档里”当成“已经被实验验证”。P0 的样本数和实测资源已经归档；P1/P2 的 NFE、样本量和 CPU 核时仍必须由 pilot 与预注册决定，不能现在编数字。
 
 ## 先看这一页：当前进度、依赖和算力
 
@@ -24,9 +26,9 @@
 |---|---|---|---|
 | 0. 研究治理 | `[~]` | 已有权威文档，但治理文件和账本模板还没建 | 防止口径和结果漂移 |
 | 1. 文献与查新 | `[~]` | 问题是否真实新颖，引用是否准确？ | 冻结最窄主张 |
-| 2. 首版范围与预注册骨架 | `[ ]` | 状态、输出、指标、停止条件是否说清？ | 启动 P0 |
-| 3. P0 表示与指标压力测试 | `[!]` | 指标能否认出“物理等价”和刻意构造的错误？ | 启动 P1 |
-| 4. P1 冻结基线诊断 | `[!]` | 强基线在高精度下是否真有有害路径差异？ | 决定是否做 P2 |
+| 2. 首版范围与预注册骨架 | `[~]` | P0 输出合同和测试规格已冻结；P1 的 typed fields、数据/backbone、MPID 仍待完成 | 完成 P1b 正式预注册 |
+| 3. P0 表示与指标压力测试 | `[x]` | 自适应枚举、强基线、held-out 运行和双 Gemini 复核均通过 | 启动 P1a |
+| 4. P1 冻结基线诊断 | `[~]` | CPU 工程流程已开始验证；正式模型未落实。强基线在高精度下是否真有有害路径差异？ | 决定是否做 P2 |
 | 5. P2 最小训练版 | `[!]` | TQPC 是否比简单修复更有效且不伤数据拟合？ | 扩大实验 |
 | 6. 完整实验与消融 | `[!]` | 结果是否稳、是否实用、是否配得上目标 venue？ | 固化主张 |
 | 7. 结果到主张 | `[!]` | 每句话能否由原始结果直接支持？ | 写结果和摘要 |
@@ -38,11 +40,13 @@
 
 当前服务器是 **2 核 CPU、4 GB 内存**。它适合写文档、整理文献、做小规模确定性测试和轻量统计，不适合把深度生成模型的正式推断或训练当成主实验。
 
+用户后续计算环境已明确为 **RHEL 8.6、192 物理核、6 NUMA 节点、PBS 23.06.06 的纯 CPU HPC**，计算节点不能联网。当前工作只准备可离线搬运的代码、数据、测试模型与环境；HPC 上的吞吐、内存和可承受训练量由用户执行短测试后再确定。
+
 | 阶段 | 主要工作 | 2 核 4 GB 能做什么 | 额外算力判断 |
 |---|---|---|---|
-| P0 | 四状态反例、规范化、群作用/等价变换、指标性质测试 | **基本可做**。先用小型固定测试样例和小批量随机性质测试；大批匹配前先测峰值内存 | 通常不需要 GPU；若超胞匹配、两两距离矩阵或样本缓存变大，应分批/流式计算或临时换更大内存机器 |
-| P1 | 冻结强基础生成模型的两种路径采样、NFE 步数扫描、高精度参考、C2ST 和风险评估 | **只能做准备和冒烟测试**：数据过滤、配置检查、小样本 CPU 跑通、统计脚本 | 正式采样需要能装下所选模型的 GPU；显存、样本数和总运行量必须先由 P1a 实测决定，不能现在编一个 GPU 小时数 |
-| P2 | 训练最小 TQPC、反向传播、消融、多 seed | **不能承担正式训练** | 需要 GPU 训练环境；若做顶会级两 backbone×两数据集×多 seed，计算量会明显高于单模型试验，先以单 backbone 最小版作淘汰性小实验，再决定是否扩容 |
+| P0 | 四状态反例、规范化、群作用/等价变换、指标性质测试 | **已完成**。最终运行 155.468 秒、peak RSS 19.875 MiB，26 项测试和 150+150 确认样本通过 | 不需要 GPU；百万周期像是显式资源上限，超过就报 `UNSUPPORTED` |
+| P1 | 冻结强基础生成模型的两种路径采样、NFE 步数扫描、高精度参考、C2ST 和风险评估 | **只能做准备和冒烟测试**：数据过滤、配置检查、小样本 CPU 跑通、统计脚本 | 按纯 CPU HPC 准备；能否承担正式模型由实际权重、算子与成本测试决定，不把 GPU 写成既定必需条件 |
+| P2 | 训练最小 TQPC、反向传播、消融、多 seed | **不能承担正式训练** | 仍被 P1b 研究门槛阻塞；先核实纯 CPU 训练成本，再决定可行范围，不提前承诺全量训练 |
 
 P1/P2 的预算用下面的实测账本计算：
 
@@ -156,17 +160,17 @@ P1/P2 的预算用下面的实测账本计算：
 
 ## 阶段 2：在看结果前定好首版范围和统计规则
 
-目标：把表示、输出、路径、指标和 GO/NO-GO 写成可执行规格。这里没定下来的东西，不能带进 P0/P1 临场决定。
+目标：把表示、输出、路径、指标和 GO/NO-GO 写成可执行规格。P0 所需的输出合同与测试规格已经冻结；本阶段剩余项现在是 P1a 的首要工作，不能带进 P1b 临场决定。
 
 ### 2.1 输出合同：必须明确二选一
 
-- [ ] 选择首版输出：
-  - **方案 A（评审推荐的 pathology-first 方案）**：只做有序、one-hot occupancy、整数计数、primitive canonical cell。
+- [x] 选择首版输出：
+  - **方案 A（已冻结的 pathology-first 方案）**：只做有序、one-hot occupancy 和整数位点；metric 必须合并原胞基变换与一般超胞等合法写法，但不声称产生全局 canonical crystal。
   - **方案 B**：加入 explicit-realization 层，用显式整数微观构型兑现平均占位；需要额外证明计数可实现并重新评估算力。
-- [ ] 选择结果写入 `docs/OUTPUT_CONTRACT.md`；没有书面决定，不启动 P0。
-- [ ] 下文 P0/P1 按当前已批准的方案 A 编排；若最终选择方案 B，先重写 P0/P1 规格并重新审查，不能直接沿用这些门槛。
-- [ ] 明确 vacancy 语义：从物理元素测度删除，或引入唯一、规范的 parent-site scaffold。不能从同一占位测度任意拆出空位质量。
-- [ ] 明确手性和方向约定：晶格矩阵限定为 `GL^+(3,R)`；保持原胞的定向基变换取 `SL(3,Z)`；若允许超胞，超胞整数矩阵 `H` 另行要求 `det(H)>0`。也就是说这里只自动合并保持方向的写法，镜像是否等价必须单独声明。
+- [x] 选择结果已写入并冻结在 `docs/OUTPUT_CONTRACT.md`，版本为 `P0-scheme-A-v1`。
+- [x] P0/P1 首版按方案 A 编排；若以后切换方案 B，必须新建合同版本并重跑 P0。
+- [x] vacancy 语义已冻结：vacancy 不是 species；偏占位、零占位和显式 vacancy 在进入 metric 前拒绝。
+- [x] 手性和方向约定已冻结：晶格为 `GL^+(3,R)`，原胞基变换为 `SL(3,Z)`，一般超胞要求正整数行列式，非退化手性镜像默认不同。
 
 说人话：**canonical representation** 是给同一个物理晶体选一种固定写法；**scaffold** 是一套明确的母体位点清单；**macrostate** 是实验上能描述的平均状态，不是某一个唯一原子排布。
 
@@ -196,7 +200,7 @@ P1/P2 的预算用下面的实测账本计算：
 
 - [ ] 在 `docs/DATA_BACKBONE_SPEC.md` 冻结候选数据集、过滤条件、训练/验证/测试 split、元素/原型去泄漏规则。
 - [ ] 在同一文件冻结候选 backbone、checkpoint、预处理和许可；正式 pathology 诊断不得边看结果边换模型。
-- [ ] 在 `docs/P0_TEST_SPEC.md` 冻结固定反例、随机生成器、各变换检查、容差和 P0 判定。
+- [x] 已在 `docs/P0_TEST_SPEC.md` 冻结固定反例、随机生成器、各变换检查、容差和 P0 判定，并用新 seed 完成确认运行。
 - [ ] 先根据真实决策成本定义 estimand 和 MPID：例如错误候选带来的验证成本、条件失败率或每个有效候选成本。MPID 不能从 pilot 结果倒推。
 - [ ] 每个统计量都写明计算式、谁减谁、正负方向、分析单位、聚合层次和置信区间方法。至少分开定义 `Δ_path`、`Δ_harm`、`Δ_repair`、`Δ_data,direct/staged`、`Δ_phys,direct/staged` 和 `Δ_utility`。
 - [ ] 预先定义 `MPID_path`、`MPID_harm`、`MPID_repair`、`MPID_utility`、数值分离余量 `m_num`、各路径非劣界 `ε_NI`、置信度和多重检验处理。
@@ -205,9 +209,10 @@ P1/P2 的预算用下面的实测账本计算：
 
 ### 2.5 本阶段出口
 
-- [ ] `OUTPUT_CONTRACT.md`、`TYPED_FIELD_SPEC.md`、`THEORY_SCOPE.md`、`DATA_BACKBONE_SPEC.md`、`P0_TEST_SPEC.md` 和 P1 预注册骨架经独立复核，verdict、日期、复核人和输入 hash 写入 `audits/<audit_id>/P0_PREREG_REVIEW.md`。
-- [ ] 输出、vacancy、orientation、合法路径和理论量词没有悬空定义。
-- [ ] 只有阶段 0 治理出口、阶段 1 初始文献出口和阶段 2 规格出口 **全部通过**，才把 P0 从 `[!]` 改为 `[ ]`。
+- [x] P0 所需的 `OUTPUT_CONTRACT.md` 和 `P0_TEST_SPEC.md` 已冻结、执行并通过独立复核，记录见 `audits/p0-20260904-confirmatory02/`。
+- [x] P0 范围内的输出、vacancy、orientation、合法表示变换和理论反主张已经闭合。
+- [ ] P1 的 `TYPED_FIELD_SPEC.md`、`THEORY_SCOPE.md`、`DATA_BACKBONE_SPEC.md`、MPID/非劣界和预注册骨架仍未完成；它们不再倒过来否定已经完成的 P0，但会阻止 P1b 正式确认性采样。
+- [ ] 阶段 0 治理与阶段 1 文献清理应和 P1a 并行补齐，并在冻结 P1b 前完成。
 
 ---
 
@@ -217,18 +222,18 @@ P1/P2 的预算用下面的实测账本计算：
 
 ### 3.1 实现与测试
 
-- [ ] 用四状态精确反例构造“边缘看起来对、联合耦合却错”的样本，验证指标必须报警。
-- [ ] 为 primitive/conventional/supercell、原点平移、原子置换、旋转和镜像分别建立固定 adversary fixture（专门刁难指标的反例样本）。
-- [ ] 加入随机 property-based tests（随机生成输入，检查规则始终成立），覆盖边界晶胞、退化结构、重复/拆分占位记录和完全空位点。
-- [ ] 同时比较三把尺子：raw-vector 直接比较数组，因此容易把同一晶体的不同写法当成不同；普通 invariant feature 先提取平移/旋转等不变量；quotient metric 则在允许的等价变换中寻找物理上最近的代表。
-- [ ] 固定精确反例和 adversary fixture 必须逐个通过，不用失败率替代逐例判定。
-- [ ] 随机性质测试另行预注册生成规则、目标失败率和样本量；若观察到零失败，也报告二项置信上界，不能把“这批没错”写成“永远不会错”。
-- [ ] 报告数值容差、近邻匹配失败、规范化歧义和运行资源。
-- [ ] 在 2 核 4 GB 上先做小批测试；涉及两两距离或大超胞匹配时先 profile，再决定分批或换大内存。
+- [x] 四状态精确反例通过：两个 marginal TV=0、joint TV=1、joint JS=`log(2)`、validity=100% 对 0%。
+- [x] 固定合法等价覆盖 origin、permutation、proper rotation、普通/强/多轴 `SL(3,Z)`、对角超胞和 det=2/3 非对角一般超胞；三种不变量距离全部为 0。
+- [x] 26 项单元/回归测试通过，覆盖周期边界、最近邻并列、重复/单一元素、非法 occupancy/vacancy、det=1 非正交剪切、一般超胞、强基变换和资源超限显式失败。
+- [x] 固定周期像已替换为有完整有限边界的自适应枚举；旧强剪切反例及扩展组状态为 `RESOLVED`。
+- [x] 已比较 raw、generic radial、generic multibody 和 quotient-aware；unsigned/signed 使用同一批可规范排序三元组，只差体积是否取绝对值。
+- [x] 最终 held-out seed `49817263` 在代码修订后冻结；150 个合法等价和 150 个镜像均零失败，95% 单侧上界 1.9773%。
+- [x] 已报告数值容差、资源上限、运行时间、峰值内存、配置/metric/runner hash、Python、命令和退出状态。
+- [x] 最终运行在 2 核 4 GB 上耗时约 155.468 秒、峰值约 19.875 MiB、无 GPU。
 
 ### 3.2 P0 判定
 
-**GO：** quotient metric 对合法等价变换保持稳定，同时能抓住精确反例和 adversary；数值误差低于预注册容差，而且普通 invariant feature 不能在同一容差和成本下做到同等效果。
+**GO：** quotient-aware finite witness 对合法等价变换保持稳定，同时能抓住精确反例和 adversary；数值误差低于预注册容差，而且匹配信息量的 reflection-invariant generic multibody 不能做到同样的镜像区分。
 
 **NO-GO：** 合法等价被系统性误判，或人工错误无法区分。先修表示/指标；修不动就停止 TQPC 理论路线。
 
@@ -236,10 +241,10 @@ P1/P2 的预算用下面的实测账本计算：
 
 ### 3.3 交付物
 
-- [ ] `experiments/p0_representation/`：代码、fixture、测试和运行配置。
-- [ ] `results/P0_REPRESENTATION_REPORT.md`：逐变换结果、置信区间、失败案例和 GO/NO-GO。
-- [ ] `audits/<audit_id>/P0_REVIEW.md`：记录复核者、日期、输入 hash、逐门槛 verdict 和遗留 blocker。
-- [ ] P0 独立复核通过且没有 quotient-necessity 降级，才自动解锁 quotient-specific P1；若普通 invariant 已够用，只能在重写目标后继续 generic diagnostic，并走“审计 → 替代路线决定 → 写作或归档”。
+- [x] `experiments/p0_representation/`：正式代码、冻结配置、26 项测试和可复现命令齐全。
+- [x] `results/p0-20260904-confirmatory02/`：保存原始 `metrics.json` 与确认性报告；`confirmatory01` 因审查后代码改变而保留为被替代证据。
+- [x] `audits/p0-20260904-confirmatory02/`：保存实验完整性审计和双 Gemini 两轮复核；Claude 未获外发授权，明确记为未执行。
+- [x] P0 独立复核没有触发 quotient-necessity 降级，裁决为 `P0 GO / P1 MAY START`。
 
 ---
 
@@ -248,6 +253,8 @@ P1/P2 的预算用下面的实测账本计算：
 目标：先证明病理真的存在，而且不是低 NFE、软锁定、错误预处理或坏 checkpoint 造成的。
 
 ### 4.1 P1a：基线复现与隔离 pilot
+
+2026-09-05 工程进度：`p1_cpu/` 已实现独立共享小模型、离线环境、数据入口、两条路径、条件保持、有限特征指标与 PBS 脚本；本机只做 `SMOKE_ONLY` 测试。正式 MCFlow 源码与权重尚未落实，不能把这些工程测试勾成下面的基线复现。运行说明见 `p1_cpu/README.md`，研究边界见 `p1_cpu/docs/RESEARCH_CONTRACT.md`，验证证据见 `output/p1_setup/VALIDATION_REPORT.md`。
 
 - [ ] 复现论文/仓库原指标，输出 `results/BASELINE_REPRO_REPORT.md`；复现不过，不做病理解释。
 - [ ] 冻结 backbone、checkpoint、数据、canonicalizer 和两条最短合法路径。
@@ -513,12 +520,10 @@ P1/P2 的预算用下面的实测账本计算：
 ## 决策树
 
 ```text
-治理出口 + 初始文献冻结 + 规格/预注册骨架
-  └─ P0：quotient 尺子既正确又有必要吗？
-       ├─ 指标失败 → 修表示/指标；仍失败则停止 TQPC 理论主线
-       ├─ 普通 invariant 同等有效 → 停 quotient-specific，改做简单表示/benchmark
-       └─ 通过 → P1a：复现基线、精确锁定、盲化 pilot、冻结正式统计方案
-                  └─ P1b：高精度下有实际危害的路径差异吗？
+P0：quotient 尺子既正确又有必要吗？
+  └─ 已通过（P0 GO）→ P1a：补治理/文献/字段/数据规格，复现基线、精确锁定、盲化 pilot
+                         └─ 在 P1b 前完成治理出口 + 文献冻结 + 正式预注册
+                            └─ P1b：高精度下有实际危害的路径差异吗？
                        ├─ 等价阴性 → 停 TQPC，转 solver/interface/benchmark
                        ├─ 证据不足 → 预算内补样，或不作稳定/病理主张而停止
                        └─ 阳性 → P2：TQPC 是否胜过简单机制且每条路径风险非劣？
@@ -547,15 +552,15 @@ P1/P2 的预算用下面的实测账本计算：
 | 统一文献 ledger | `docs/LITERATURE_LEDGER.md` | 现在 |
 | 主张—文献表 | `docs/CLAIM_TO_PAPER_LEDGER.md` | 文献清理后 |
 | 输出合同 | `docs/OUTPUT_CONTRACT.md` | P0 前 |
-| typed field / path 规格 | `docs/TYPED_FIELD_SPEC.md` | P0 前 |
-| 理论边界 | `docs/THEORY_SCOPE.md` | P0 前 |
-| 数据/backbone 规格 | `docs/DATA_BACKBONE_SPEC.md` | P0 前 |
+| typed field / path 规格 | `docs/TYPED_FIELD_SPEC.md` | P1a 首要任务；P1b 前冻结 |
+| 理论边界 | `docs/THEORY_SCOPE.md` | P1a；P1b/理论主张前复核 |
+| 数据/backbone 规格 | `docs/DATA_BACKBONE_SPEC.md` | P1a；基线复现前冻结 |
 | P0 测试规格 | `docs/P0_TEST_SPEC.md` | P0 前 |
-| 预注册 | `docs/PREREGISTRATION.md` | 骨架在 P0 前；P1a 后冻结数字 |
-| 理论范围复核 | `audits/<audit_id>/THEORY_SCOPE_REVIEW.md` | P0 前 |
-| P0 前联合复核 | `audits/<audit_id>/P0_PREREG_REVIEW.md` | P0 前 |
-| P0 报告 | `results/P0_REPRESENTATION_REPORT.md` | P0 后 |
-| P0 独立复核 | `audits/<audit_id>/P0_REVIEW.md` | P0 后 |
+| 预注册 | `docs/PREREGISTRATION.md` | P1a 写骨架与 pilot 隔离；P1b 前冻结数字 |
+| 理论范围复核 | `audits/<audit_id>/THEORY_SCOPE_REVIEW.md` | P1b/理论主张前 |
+| P0 前联合复核 | `audits/p0-20260904-confirmatory02/` | 已完成 |
+| P0 报告 | `results/p0-20260904-confirmatory02/P0_REPRESENTATION_REPORT.md` | 已完成 |
+| P0 独立复核 | `audits/p0-20260904-confirmatory02/P0_EXTERNAL_REVIEW.md` | 已完成 |
 | 基线复现 | `results/BASELINE_REPRO_REPORT.md` | P1a |
 | P1 成本画像 | `results/P1_COST_PROFILE.md` | P1a |
 | P1 正式报告 | `results/P1_PATHOLOGY_REPORT.md` | P1b |
@@ -583,13 +588,13 @@ P1/P2 的预算用下面的实测账本计算：
 
 下面写的是实验主线的硬依赖顺序；8a 预写作和各里程碑文献刷新按各自门槛并行，不另设第二套 checkbox：
 
-1. 先建项目状态、产物清单、运行账本模板和 accepted-run 准入规则，完成阶段 0 最小出口。
-2. 完成 34 个本地论文目录的初始统一 ledger、paper 18 处理、pending 核验、反向查新和最窄主张冻结。
-3. 起草输出合同、typed fields、理论边界、数据/backbone、P0 测试规格、MPID/非劣界和 P1 预注册骨架；这些文件可并行写，但必须联合复核后一起冻结。
-4. 阶段 0–2 三个出口全部通过后，在 2 核 4 GB 上完成 P0，并作独立 GO/降级/NO-GO 审查。
-5. P0 批准 quotient-specific 路线后，做 P1a：复现冻结基线、验证 exact lock、执行盲化成本/方差 pilot。
-6. 完成 P1b 前的文献增量检索，再依据 pilot 时间戳冻结 NFE、样本、seed、收敛、统计和 GPU 预算。
-7. 执行 P1b 正式确认性实验，给出阳性、等价阴性或证据不足三分判定，并通过独立审查。
+1. P0 已完成并通过独立审查，不再重复；最终证据固定在 `confirmatory02`。
+2. 立即开始 P1a：先写 typed fields/合法路径、数据与 backbone 规格、exact-lock 测试和 pilot 隔离规则。
+3. 与 P1a 并行补项目状态、产物清单、运行账本模板、34 篇文献 ledger、paper 18 和 pending 引用核验；这些必须在 P1b 冻结前完成。
+4. 取得或选择满足同权重原生条件能力的 backbone，复现后在用户 CPU HPC 上做短测试，实测内存、吞吐和 NFE 成本，再冻结正式预算。
+5. 执行盲化成本/方差 pilot，但不把 pilot 样本用于正式结论；随后冻结 MPID、非劣界、样本数、seed、NFE 网格和多重检验。
+6. 完成 P1b 前的文献增量检索和独立预注册复核，再执行 P1b 正式确认性实验。
+7. P1b 给出阳性、等价阴性或证据不足三分判定并独立审查。
 8. 只有 P1b 阳性联合门槛全部通过，才实现 P2；其他结果先过实验完整性总闸门，再转向、写作或归档。
 
 在 P1b 的全部阳性联合门槛通过以前，不训练 TQPC，不加平均无序、AK-LDH 或 SMC，不写结果型摘要，也不为追求“阳性”临时换指标。

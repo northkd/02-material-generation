@@ -1,0 +1,432 @@
+{
+  "benchmarks": {
+    "generic_multibody": {
+      "median_ms": 1978.454083,
+      "pair_count": 11,
+      "repetitions": 7
+    },
+    "generic_radial": {
+      "median_ms": 1479.762051,
+      "pair_count": 11,
+      "repetitions": 7
+    },
+    "quotient_aware": {
+      "median_ms": 1721.309892,
+      "pair_count": 11,
+      "repetitions": 7
+    },
+    "raw": {
+      "median_ms": 0.411293,
+      "pair_count": 11,
+      "repetitions": 7
+    }
+  },
+  "config": {
+    "benchmark_repetitions": 7,
+    "distance_tolerance": 1e-12,
+    "initial_candidate_shell": 1,
+    "lattice_determinant_floor": 1e-10,
+    "max_enumerated_images_per_center": 1000000,
+    "max_neighbors": 12,
+    "mirror_policy": "distinct_unless_properly_superimposable",
+    "mirror_threshold": 0.5,
+    "neighbor_enumeration": "adaptive_complete_radius_box_v1",
+    "one_sided_confidence": 0.95,
+    "output_contract_assumption": "A_ordered_one_hot_integer_sites",
+    "output_contract_path": "docs/OUTPUT_CONTRACT.md",
+    "output_contract_status": "frozen",
+    "output_contract_version": "P0-scheme-A-v1",
+    "random_chiral_mirror_cases": 150,
+    "random_legal_cases": 150,
+    "random_seed": 49817263,
+    "random_sl3z_operations": 2,
+    "random_sl3z_shear_limit": 8,
+    "random_species_patterns": [
+      [
+        "Li",
+        "Na",
+        "O",
+        "F"
+      ],
+      [
+        "Li",
+        "Co",
+        "O",
+        "O"
+      ],
+      [
+        "Li",
+        "Li",
+        "O",
+        "O"
+      ],
+      [
+        "Li",
+        "Li",
+        "Li",
+        "Li"
+      ]
+    ],
+    "run_type": "confirmatory",
+    "signature_round_digits": 8,
+    "status": "frozen",
+    "target_failure_rate": 0.02
+  },
+  "fixed": {
+    "four_state": {
+      "environment_marginal_tv": 0.0,
+      "joint_js": 0.6931471805599453,
+      "joint_tv": 1.0,
+      "prototype_marginal_tv": 0.0,
+      "validity": {
+        "direct": 1.0,
+        "staged": 0.0
+      }
+    },
+    "invalid_inputs": [
+      {
+        "fixture": "split_occupancy",
+        "reason": "scheme A requires one-hot occupancy exactly equal to one",
+        "rejected": true
+      },
+      {
+        "fixture": "empty_site",
+        "reason": "scheme A requires one-hot occupancy exactly equal to one",
+        "rejected": true
+      },
+      {
+        "fixture": "vacancy_label",
+        "reason": "vacancy/empty labels are not physical species in scheme A",
+        "rejected": true
+      },
+      {
+        "fixture": "duplicate_records",
+        "reason": "duplicate/coincident site records are forbidden",
+        "rejected": true
+      },
+      {
+        "fixture": "singular_lattice",
+        "reason": "lattice must lie in GL+(3,R) above the determinant floor",
+        "rejected": true
+      },
+      {
+        "fixture": "left_handed_lattice",
+        "reason": "lattice must lie in GL+(3,R) above the determinant floor",
+        "rejected": true
+      }
+    ],
+    "legal_equivalences": [
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 1.3113351974228404
+        },
+        "fixture": "origin_shift",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 2.1296009015775703
+        },
+        "fixture": "atom_permutation",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 3.3729990676882005
+        },
+        "fixture": "proper_rotation",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 9.225247964147089
+        },
+        "fixture": "primitive_basis_SL3Z",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 100.7730246643416
+        },
+        "fixture": "strong_shear_SL3Z",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 21.77068212068699
+        },
+        "fixture": "multi_axis_SL3Z",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 6.0148857013246735
+        },
+        "fixture": "conventional_2x1x1",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 9.68624798361058
+        },
+        "fixture": "supercell_2x2x1",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 10.841033161096778
+        },
+        "fixture": "general_supercell_det2",
+        "invariance_pass": true
+      },
+      {
+        "distances": {
+          "generic_multibody": 0.0,
+          "generic_radial": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 14.73252863564161
+        },
+        "fixture": "general_supercell_det3",
+        "invariance_pass": true
+      }
+    ],
+    "mirror": {
+      "distances": {
+        "generic_multibody": 0.0,
+        "generic_radial": 0.0,
+        "quotient_aware": 1.0,
+        "raw": 1.5764517119150845
+      },
+      "generic_multibody_is_blind": true,
+      "quotient_detects": true
+    },
+    "review_regressions": {
+      "det_one_shear_reason": "rotation must be orthogonal (R^T R = I)",
+      "det_one_shear_rejected": true,
+      "monoatomic_scale": {
+        "generic_multibody": 1.0,
+        "generic_radial": 1.0,
+        "quotient_aware": 1.0,
+        "raw": 1.7320508075688772
+      },
+      "repeated_species_mirror": {
+        "generic_multibody": 0.0,
+        "generic_radial": 0.0,
+        "quotient_aware": 1.0,
+        "raw": 1.5764517119150845
+      }
+    }
+  },
+  "known_limitations": {
+    "adaptive_enumeration_strong_SL3Z": {
+      "cases": [
+        {
+          "distances": {
+            "generic_multibody": 0.0,
+            "generic_radial": 0.0,
+            "quotient_aware": 0.0,
+            "raw": 10.075971417188518
+          },
+          "invariance_pass": true,
+          "transform": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "distances": {
+            "generic_multibody": 0.0,
+            "generic_radial": 0.0,
+            "quotient_aware": 0.0,
+            "raw": 100.7730246643416
+          },
+          "invariance_pass": true,
+          "transform": [
+            [
+              1,
+              20,
+              -5
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "distances": {
+            "generic_multibody": 0.0,
+            "generic_radial": 0.0,
+            "quotient_aware": 0.0,
+            "raw": 8.041511052034934
+          },
+          "invariance_pass": true,
+          "transform": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "distances": {
+            "generic_multibody": 0.0,
+            "generic_radial": 0.0,
+            "quotient_aware": 0.0,
+            "raw": 21.77068212068699
+          },
+          "invariance_pass": true,
+          "transform": [
+            [
+              1,
+              2,
+              -1
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "invariance_pass": true,
+      "status": "RESOLVED"
+    },
+    "remaining_scope_limitations": [
+      "finite local pseudometrics are not claimed to be characteristic",
+      "configured enumeration budget may return UNSUPPORTED instead of an incorrect distance",
+      "near-zero or canonically unordered chiral triples can be inconclusive"
+    ]
+  },
+  "provenance": {
+    "command": "python3 run_p0.py --config config.json --output-dir <run-output-dir> --run-id p0-20260904-confirmatory02",
+    "config_path": "experiments/p0_representation/config.json",
+    "config_sha256": "79aa10a2446095875c4bbb515c05f6cc9cadb585f6ce53acaa7380bb8335ef47",
+    "exit_status": 0,
+    "metric_code_sha256": "f3c9208acfabb36d40decc7b02796b84ab5507c546a21a63d8279d13305c5f89",
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "runner_sha256": "1332ac4824a009a731fe398d4ee247c83ae616000062dd72c5daf3eb60c21549"
+  },
+  "random": {
+    "chiral_mirror": {
+      "cases": 150,
+      "failure_examples": [],
+      "failure_rate_upper": 0.019773438164508494,
+      "generic_multibody_detected_count": 0,
+      "generic_multibody_false_positive_examples": [],
+      "generic_multibody_false_positives": 0,
+      "maximum_generic_multibody_distance": 0.0,
+      "minimum_quotient_distance": 1.0,
+      "quotient_failures": 0,
+      "species_pattern_counts": {
+        "Li/Co/O/O": 38,
+        "Li/Li/Li/Li": 37,
+        "Li/Li/O/O": 37,
+        "Li/Na/O/F": 38
+      }
+    },
+    "legal": {
+      "cases": 150,
+      "failure_examples": [],
+      "failure_rate_upper": 0.019773438164508494,
+      "failures": 0,
+      "max_distances": {
+        "generic_multibody": 0.0,
+        "generic_radial": 0.0,
+        "quotient_aware": 0.0
+      },
+      "species_pattern_counts": {
+        "Li/Co/O/O": 38,
+        "Li/Li/Li/Li": 37,
+        "Li/Li/O/O": 37,
+        "Li/Na/O/F": 38
+      },
+      "transform_counts": {
+        "atom_permutation": 22,
+        "diagonal_supercell": 21,
+        "fixed_strong_SL3Z": 21,
+        "general_supercell": 21,
+        "origin_shift": 22,
+        "proper_rotation": 22,
+        "random_SL3Z": 21
+      }
+    },
+    "seed": 49817263
+  },
+  "resources": {
+    "cpu_count_declared": 2,
+    "gpu_used": false,
+    "peak_rss_mib": 19.875,
+    "wall_clock_seconds": 155.46776315600073
+  },
+  "run_id": "p0-20260904-confirmatory02",
+  "verdict": {
+    "candidate_verdict": "P0 GO",
+    "claim_boundary": "只放行 P1 的实证研究；不把有限局部 pseudometric 宣称为完整或 characteristic 的商空间 metric。",
+    "project_gate": "P1 MAY START",
+    "project_gate_reasons": []
+  }
+}

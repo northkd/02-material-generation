@@ -1,0 +1,201 @@
+{
+  "benchmarks": {
+    "generic": {
+      "median_ms_for_seven_pairs": 46.193914,
+      "pair_count": 7,
+      "repetitions": 7
+    },
+    "quotient_aware": {
+      "median_ms_for_seven_pairs": 47.580279,
+      "pair_count": 7,
+      "repetitions": 7
+    },
+    "raw": {
+      "median_ms_for_seven_pairs": 0.365012,
+      "pair_count": 7,
+      "repetitions": 7
+    }
+  },
+  "config": {
+    "benchmark_repetitions": 7,
+    "distance_tolerance": 1e-12,
+    "lattice_determinant_floor": 1e-10,
+    "mirror_policy": "distinct_unless_properly_superimposable",
+    "one_sided_confidence": 0.95,
+    "output_contract_assumption": "A_ordered_one_hot_integer_primitive",
+    "periodic_image_range": 1,
+    "random_chiral_mirror_cases": 150,
+    "random_legal_cases": 150,
+    "random_seed": 20260904,
+    "signature_round_digits": 8,
+    "status": "exploratory",
+    "target_failure_rate": 0.02
+  },
+  "fixed": {
+    "four_state": {
+      "environment_marginal_tv": 0.0,
+      "joint_js": 0.6931471805599453,
+      "joint_tv": 1.0,
+      "prototype_marginal_tv": 0.0,
+      "validity": {
+        "direct": 1.0,
+        "staged": 0.0
+      }
+    },
+    "invalid_inputs": [
+      {
+        "fixture": "split_occupancy",
+        "reason": "scheme A requires one-hot occupancy exactly equal to one",
+        "rejected": true
+      },
+      {
+        "fixture": "empty_site",
+        "reason": "scheme A requires one-hot occupancy exactly equal to one",
+        "rejected": true
+      },
+      {
+        "fixture": "vacancy_label",
+        "reason": "vacancy/empty labels are not physical species in scheme A",
+        "rejected": true
+      },
+      {
+        "fixture": "duplicate_records",
+        "reason": "duplicate/coincident site records are forbidden",
+        "rejected": true
+      },
+      {
+        "fixture": "singular_lattice",
+        "reason": "lattice must lie in GL+(3,R) above the determinant floor",
+        "rejected": true
+      },
+      {
+        "fixture": "left_handed_lattice",
+        "reason": "lattice must lie in GL+(3,R) above the determinant floor",
+        "rejected": true
+      }
+    ],
+    "legal_equivalences": [
+      {
+        "distances": {
+          "generic": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 1.3113351974228404
+        },
+        "fixture": "origin_shift",
+        "generic_pass": true,
+        "quotient_pass": true
+      },
+      {
+        "distances": {
+          "generic": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 2.1296009015775703
+        },
+        "fixture": "atom_permutation",
+        "generic_pass": true,
+        "quotient_pass": true
+      },
+      {
+        "distances": {
+          "generic": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 3.3729990676882005
+        },
+        "fixture": "proper_rotation",
+        "generic_pass": true,
+        "quotient_pass": true
+      },
+      {
+        "distances": {
+          "generic": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 9.225247964147089
+        },
+        "fixture": "primitive_basis_SL3Z",
+        "generic_pass": true,
+        "quotient_pass": true
+      },
+      {
+        "distances": {
+          "generic": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 6.0148857013246735
+        },
+        "fixture": "conventional_2x1x1",
+        "generic_pass": true,
+        "quotient_pass": true
+      },
+      {
+        "distances": {
+          "generic": 0.0,
+          "quotient_aware": 0.0,
+          "raw": 9.68624798361058
+        },
+        "fixture": "supercell_2x2x1",
+        "generic_pass": true,
+        "quotient_pass": true
+      }
+    ],
+    "mirror": {
+      "distances": {
+        "generic": 0.0,
+        "quotient_aware": 1.0,
+        "raw": 1.5764517119150845
+      },
+      "generic_is_blind": true,
+      "quotient_detects": true
+    }
+  },
+  "provenance": {
+    "command": "python3 run_p0.py --config config.json --output-dir <run-output-dir> --run-id p0-20260904-exploratory",
+    "config_path": "/tmp/tqpc-p0-NBRCK4/stage/experiments/p0_representation/config.json",
+    "config_sha256": "b639795fedf3aa6ab99c0a21e1bb178d03cd1e9bbdf6096b2d3b1199ff63bcc1",
+    "exit_status": 0,
+    "metric_code_sha256": "595b2972ffe57bc921461592decabe47ca8403c154791929e3d450a4ea336358",
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "runner_sha256": "6738e58a25de3f4f0d588a1c7dc436ec8bd92e17fcb41aa59770cdeb951f401e"
+  },
+  "random": {
+    "chiral_mirror": {
+      "cases": 150,
+      "failure_examples": [],
+      "failure_rate_upper": 0.019773438164508494,
+      "generic_distinct_count": 0,
+      "minimum_quotient_distance": 1.0,
+      "quotient_failures": 0
+    },
+    "legal": {
+      "cases": 150,
+      "failure_examples": [],
+      "failure_rate_upper": 0.019773438164508494,
+      "failures": 0,
+      "max_generic_distance": 0.0,
+      "max_quotient_distance": 0.0,
+      "transform_counts": {
+        "atom_permutation": 30,
+        "origin_shift": 30,
+        "primitive_basis_SL3Z": 30,
+        "proper_rotation": 30,
+        "supercell_2x1x1": 30
+      }
+    },
+    "seed": 20260904
+  },
+  "resources": {
+    "cpu_count_declared": 2,
+    "gpu_used": false,
+    "peak_rss_mib": 17.5,
+    "wall_clock_seconds": 3.0743960279996827
+  },
+  "run_id": "p0-20260904-exploratory",
+  "verdict": {
+    "candidate_verdict": "EXPLORATORY GO",
+    "project_gate": "BLOCKED",
+    "project_gate_reasons": [
+      "OUTPUT_CONTRACT.md 尚未签字",
+      "当前只是有限局部 pseudometric，不是 characteristic quotient metric",
+      "目前只比较了一个简单的 generic radial baseline",
+      "P0 预注册尚未完成独立复核"
+    ]
+  }
+}
