@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "name": "2d_original",
+      "shape": [
+        4,
+        4
+      ],
+      "n_a": 8,
+      "prior_c2": 1.225,
+      "truth_tilt": -4.9,
+      "sigma": 0.02
+    },
+    {
+      "name": "2d_strong_order",
+      "shape": [
+        4,
+        4
+      ],
+      "n_a": 8,
+      "prior_c2": 1.225,
+      "truth_tilt": -9.0,
+      "sigma": 0.02
+    },
+    {
+      "name": "2d_competing",
+      "shape": [
+        4,
+        4
+      ],
+      "n_a": 8,
+      "prior_c2": -3.0,
+      "truth_tilt": -7.0,
+      "sigma": 0.02
+    },
+    {
+      "name": "2d_other_composition",
+      "shape": [
+        4,
+        4
+      ],
+      "n_a": 6,
+      "prior_c2": 1.225,
+      "truth_tilt": -6.0,
+      "sigma": 0.02
+    },
+    {
+      "name": "3d_order",
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "n_a": 9,
+      "prior_c2": 1.225,
+      "truth_tilt": -8.0,
+      "sigma": 0.02
+    },
+    {
+      "name": "3d_tolerant",
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "n_a": 9,
+      "prior_c2": 1.225,
+      "truth_tilt": -8.0,
+      "sigma": 0.08
+    }
+  ],
+  "methods": [
+    "uniform",
+    "adaptive_swap",
+    "adaptive_block",
+    "feedback_swap",
+    "feedback_block"
+  ],
+  "seeds": 20,
+  "seed_start": 82000,
+  "budgets": [
+    128,
+    512,
+    2048
+  ],
+  "batch": 64,
+  "seed_schedule": "same seed per case/method; paired runs, not identical proposals",
+  "primary_metrics": [
+    "microstate_tv",
+    "correlation_class_js",
+    "heldout_plaquette_error"
+  ],
+  "source_sha256": "73a0c0df643c7904fa15a1c2e5e51e6919af953c26adcfb83ed2dee19739caae"
+}

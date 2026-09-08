@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "verified_rows": 1800,
+  "verified_output_pools": 1800,
+  "checks": [
+    "source/config consistency",
+    "complete case-method-seed-budget grid",
+    "integer composition",
+    "no duplicate diversity credit",
+    "normalized weights",
+    "CSV matches stored structures and weights"
+  ],
+  "scope": "Artifact and protocol integrity checks; not an independent external scientific review."
+}
