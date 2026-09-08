@@ -11,6 +11,9 @@
 3. [已有实验说明与证据边界](docs/EXPERIMENT_STATUS.md)
 4. [相关文献与阅读顺序](paper/README.md)
 5. [给 Fable 5.1 的任务书](docs/FABLE_5_1_PROMPT.md)
+6. [FABLE 5.1：无序集合采样专题评审](docs/review/FABLE_5_1_DISORDER_SAMPLING_REVIEW.md)
+
+2026-09-08 专题评审给出了集合目标与有限副本的严格区分、最近方法对照、两个守恒占位提议及正反概率证明。配套的 [精确机制检查](experiments/disorder_proposal_pilot/README.md) 已实际运行，检验了正确核、错误逆向残差和有限副本偏差；尚未证明首选机制在等计算成本下超过强传统块采样。运行说明和原始结果均保留，真实材料验证与等代价判决实验明确列为后续计划。
 
 已完成的 v2 验证位于 [experiments/ensemble_feedback_validation_v2](experiments/ensemble_feedback_validation_v2/README.md)。它有 600 次运行、1800 条检查点记录，原始结构池、权重、配置与结果均保留。反馈交换改善了输入平均值拟合和部分分布指标，但独立结构统计变差；成组反馈没有稳定优势。它提供了设计下一步算法的信号，不证明整个问题无价值，也不证明已经取得新算法突破。
 
