@@ -1,9 +1,0 @@
-{
-  "run": "confirmatory",
-  "process_exit_code": 0,
-  "stderr_bytes": 0,
-  "stdout_log": "run.log",
-  "completed_runs": 600,
-  "checkpoint_rows": 1800,
-  "note": "This is an execution-status record, not stderr content. The original stderr file was empty. Quark returned HTTP 500 when reading back a zero-byte file, so this nonempty record is delivered instead."
-}
