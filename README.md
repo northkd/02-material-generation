@@ -1,5 +1,7 @@
 # 02 材料生成：冻结权重下的外层策略进化与 DFT 审计
 
+![研究墙报：冻结权重下的外层策略进化与 DFT 审计](assets/research-poster.png)
+
 LLM Agent 调度晶体生成模型（主力 MatterGen），通过 program evolution 改写条件选择、采样分配和筛选策略。研究重点是：**固定生成结构尝试数与 DFT 验证名额下的实际唯一新颖交付，代理误差来源，以及延迟 DFT 干预的净收益。**
 
 ## 当前状态
